@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="660" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">01 / Code flow: command -&gt; pipeline step -&gt; specialised functions</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Arrows show function calls; files under results/ connect separate command invocations.</text>
+<rect x="30" y="105" width="300" height="105" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="45" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">main.py: main(argv)</text>
+<text x="45" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">argparse -&gt; load_config()</text>
+<text x="45" y="188" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">STEPS[step](cfg)</text>
+<rect x="395" y="105" width="360" height="105" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="410" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">pipeline.py: step_baseline(cfg)</text>
+<text x="410" y="164" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">load split -&gt; features -&gt; fit/select</text>
+<text x="410" y="187" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">-&gt; save model + validation metrics</text>
+<path d="M330,157 L395,157" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="845" y="105" width="325" height="105" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="860" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">app/app.py: build_demo()</text>
+<text x="860" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Separate entry point</text>
+<text x="860" y="188" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Predictor -&gt; saved model</text>
+<rect x="30" y="285" width="270" height="115" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="45" y="315" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Check</text>
+<text x="45" y="344" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">manifest.build_manifest()</text>
+<text x="45" y="367" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">duplicates: SHA-256 + pHash</text>
+<text x="45" y="390" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">-&gt; manifest.csv</text>
+<rect x="325" y="285" width="260" height="115" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="340" y="315" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Split</text>
+<text x="340" y="344" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#102c46" text-anchor="start">split.grouped_stratified_split()</text>
+<text x="340" y="364" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#102c46" text-anchor="start">check_no_leakage()</text>
+<text x="340" y="384" font-family="Arial, sans-serif" font-size="13" font-weight="normal" fill="#102c46" text-anchor="start">-&gt; split.csv</text>
+<rect x="610" y="285" width="260" height="115" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="625" y="315" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Baseline</text>
+<text x="625" y="344" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">features.extract_many()</text>
+<text x="625" y="366" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">baseline.select_and_train()</text>
+<text x="625" y="388" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">-&gt; model_baseline.joblib</text>
+<rect x="895" y="285" width="275" height="115" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="910" y="315" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Improved (later)</text>
+<text x="910" y="344" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">datasets.make_loader()</text>
+<text x="910" y="366" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">cnn.build_model/train_model()</text>
+<text x="910" y="388" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">-&gt; model_improved.pt</text>
+<path d="M300,340 L325,340" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M585,340 L610,340" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M870,340 L895,340" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="30" y="455" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#1576b8" text-anchor="start">M1: understand and reproduce check, split and baseline; explain validation results.</text>
+<rect x="30" y="490" width="1140" height="115" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="45" y="520" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Final evaluation and robustness (later)</text>
+<text x="45" y="549" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">evaluate: both saved models -&gt; same held-out test -&gt; metrics.py -&gt; confusion matrices / CSV / JSON</text>
+<text x="45" y="573" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">robustness: applies fixed image corruptions, then inference; it does not train the models.</text>
+</svg>

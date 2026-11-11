@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="750" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">03 / Data model: files on disk and Python objects</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">A folder label, a CSV row, a feature vector and a trained model are different objects.</text>
+<rect x="25" y="100" width="350" height="115" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Image files (outside project)</text>
+<text x="40" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">AIDER/fire/fire_imageXXXX.jpg</text>
+<text x="40" y="182" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">JPEG bytes -&gt; PIL.Image RGB</text>
+<text x="40" y="205" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Original resolution varies</text>
+<rect x="425" y="100" width="350" height="115" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="440" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">manifest.csv -&gt; pd.DataFrame</text>
+<text x="440" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">rel_path, label, size_bytes, sha256</text>
+<text x="440" y="182" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">readable, width, height, mode, error</text>
+<text x="440" y="205" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">phash, cluster_id, cluster_size</text>
+<path d="M375,157 L425,157" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="825" y="100" width="350" height="115" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="840" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">split.csv -&gt; pd.DataFrame</text>
+<text x="840" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">rel_path, label, sha256</text>
+<text x="840" y="182" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">cluster_id, cluster_size, split</text>
+<text x="840" y="205" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">One row per readable image</text>
+<path d="M775,157 L825,157" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="305" width="350" height="135" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="335" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">cfg: dict (from YAML)</text>
+<text x="40" y="364" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">data: root, URL, checksum</text>
+<text x="40" y="386" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">paths: results, models, gallery</text>
+<text x="40" y="408" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">baseline/improved: hyperparameters</text>
+<text x="40" y="430" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">seed, split, evaluation, robustness</text>
+<rect x="425" y="305" width="350" height="135" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="440" y="335" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">classes: list[str] -&gt; label ID</text>
+<text x="440" y="364" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">0 collapsed_building; 1 fire</text>
+<text x="440" y="386" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">2 flooded_areas; 3 normal</text>
+<text x="440" y="408" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">4 traffic_incident</text>
+<text x="440" y="430" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">Image pixels do not encode this ID</text>
+<rect x="825" y="305" width="350" height="135" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="840" y="335" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Training representations</text>
+<text x="840" y="364" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">Baseline: X ndarray [N,1796]</text>
+<text x="840" y="386" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">CNN: Dataset -&gt; DataLoader</text>
+<text x="840" y="408" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">Batch x Tensor [B,3,224,224]</text>
+<text x="840" y="430" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">y Tensor [B] of integer labels</text>
+<path d="M1000,215 L1000,305" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M775,370 L825,370" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="540" width="550" height="115" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="40" y="570" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Baseline bundle: dict in .joblib</text>
+<text x="40" y="599" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">pipeline: fitted StandardScaler + classifier</text>
+<text x="40" y="622" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">classes: ordered names; feature_params: preprocessing recipe</text>
+<rect x="625" y="540" width="550" height="115" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="570" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">CNN checkpoint: dict in .pt</text>
+<text x="640" y="599" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">state_dict: named learned tensors and buffers</text>
+<text x="640" y="623" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">arch, classes, image_size: reconstruction metadata</text>
+<path d="M1000,440 L900,540" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M1000,475 L300,475" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,475 L300,540" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+</svg>

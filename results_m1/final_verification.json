@@ -1,0 +1,30 @@
+{
+  "LOCAL_RUN_WALKTHROUGH_EN.pdf": {
+    "pages": 10,
+    "outside_page_words": 0,
+    "invalid_internal_links": 0
+  },
+  "M1_PRESENTATION_EN.pdf": {
+    "pages": 10,
+    "outside_page_words": 0,
+    "invalid_internal_links": 0
+  },
+  "M1_SPEAKER_NOTES_EN.pdf": {
+    "pages": 5,
+    "outside_page_words": 0,
+    "invalid_internal_links": 0
+  },
+  "run_checks": {
+    "successful_stages": [
+      "download",
+      "tests",
+      "check",
+      "split",
+      "baseline"
+    ],
+    "real_AIDER_test_evaluated": false,
+    "reference_model_hashes_unchanged": true,
+    "all_project_sources_compile": true,
+    "serial_trace_selected_calls": 7
+  }
+}

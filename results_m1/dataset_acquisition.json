@@ -1,0 +1,8 @@
+{
+  "archive_path": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/local_data/AIDER.zip",
+  "size_bytes": 275701096,
+  "md5": "1ad4eb02ed156e8dfa19986ff382e58b",
+  "expected_md5": "1ad4eb02ed156e8dfa19986ff382e58b",
+  "acquisition": "curl download from the configured public Zenodo URL; pipeline download verified existing archive and extracted it",
+  "source_url": "https://zenodo.org/records/3888300/files/AIDER.zip?download=1"
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="860" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">19 / pipeline.step_evaluate(): what runs and why</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Compare the already chosen models on the same held-out test partition.</text>
+<rect x="25" y="100" width="1150" height="90" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Read / require</text>
+<text x="40" y="159" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Both saved model files + split.csv + test images; guard file checked before inference.</text>
+<rect x="25" y="260" width="550" height="165" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Check TEST_SET_USED.json; _load_split()</text>
+<text x="40" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Unless force, stop if previously evaluated. Select test</text>
+<text x="40" y="343" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">rows.</text>
+<text x="40" y="367" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: protect final evaluation from accidental reuse</text>
+<path d="M575,340 L625,340" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="625" y="260" width="550" height="165" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">_baseline_test_probs(); _cnn_test_probs()</text>
+<text x="640" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Load models; preprocess test images; predict scores.</text>
+<text x="640" y="343" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: make predictions without fitting</text>
+<path d="M900,425 L900,445" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M900,445 L300,445" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,445 L300,470" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="470" width="550" height="165" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="500" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">compute_metrics(); plot_confusion()</text>
+<text x="40" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">argmax -&gt; true vs predicted; record wrong paths.</text>
+<text x="40" y="553" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: report scores and inspect class confusions</text>
+<path d="M575,550 L625,550" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="625" y="470" width="550" height="165" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="500" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">_time_inference(); save_json()</text>
+<text x="640" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Time load/preprocess/predict per image; write guard.</text>
+<text x="640" y="553" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: compare latency and record test use</text>
+<path d="M600,190 L600,225" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M600,225 L300,225" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,225 L300,260" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="700" width="1150" height="105" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="40" y="730" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Write / return</text>
+<text x="40" y="759" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Both test JSONs; comparison/per-class/error CSVs; confusion PNGs; inference_time.json; guard; timings.</text>
+<text x="40" y="783" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">robustness can reuse the chosen models. gallery uses the error CSV created here.</text>
+</svg>

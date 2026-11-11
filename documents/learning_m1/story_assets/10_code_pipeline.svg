@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="445" viewBox="0 0 1200 445">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.8"/></marker></defs>
+<rect width="1200" height="445" fill="white"/>
+<rect x="15" y="18" width="310" height="118" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2"/>
+<text x="30" y="50" font-family="Arial, sans-serif" font-size="24" fill="#1576b8" font-weight="bold" text-anchor="start">main.py: main()</text>
+<text x="30" y="85" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Read command + config</text>
+<text x="30" y="115" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Set the random seed</text>
+<rect x="405" y="18" width="335" height="118" rx="14" fill="#008779" fill-opacity=".055" stroke="#008779" stroke-width="2"/>
+<text x="420" y="50" font-family="Arial, sans-serif" font-size="24" fill="#008779" font-weight="bold" text-anchor="start">STEPS[&quot;baseline&quot;](cfg)</text>
+<text x="420" y="85" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Command -&gt; mapped function</text>
+<text x="420" y="115" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Example: baseline selected</text>
+<rect x="820" y="18" width="365" height="118" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2"/>
+<text x="835" y="50" font-family="Arial, sans-serif" font-size="24" fill="#1576b8" font-weight="bold" text-anchor="start">pipeline.step_baseline(cfg)</text>
+<text x="835" y="85" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Read split -&gt; extract features</text>
+<text x="835" y="115" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Fit, validate and save model</text>
+<path d="M337,78 L392,78" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M752,78 L807,78" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="15" y="177" font-family="Arial, sans-serif" font-size="23" fill="#102c46" font-weight="bold" text-anchor="start">Command responsibilities (each command runs one stage)</text>
+<rect x="15" y="199" width="270" height="100" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2"/>
+<text x="28" y="230" font-family="Arial, sans-serif" font-size="25" fill="#1576b8" font-weight="bold" text-anchor="start">download</text>
+<text x="28" y="258" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">Archive -&gt; verified</text>
+<text x="28" y="285" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">images</text>
+<rect x="315" y="199" width="270" height="100" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2"/>
+<text x="328" y="230" font-family="Arial, sans-serif" font-size="25" fill="#1576b8" font-weight="bold" text-anchor="start">check</text>
+<text x="328" y="258" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">Images -&gt; manifest /</text>
+<text x="328" y="285" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">duplicates</text>
+<rect x="615" y="199" width="270" height="100" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2"/>
+<text x="628" y="230" font-family="Arial, sans-serif" font-size="25" fill="#1576b8" font-weight="bold" text-anchor="start">split</text>
+<text x="628" y="258" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">Groups -&gt; train / val /</text>
+<text x="628" y="285" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">test</text>
+<rect x="915" y="199" width="270" height="100" rx="14" fill="#008779" fill-opacity=".055" stroke="#008779" stroke-width="2"/>
+<text x="928" y="230" font-family="Arial, sans-serif" font-size="25" fill="#008779" font-weight="bold" text-anchor="start">baseline</text>
+<text x="928" y="258" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">HSV/HOG -&gt; fit</text>
+<text x="928" y="285" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">classifiers</text>
+<rect x="15" y="309" width="270" height="100" rx="14" fill="#d57a18" fill-opacity=".055" stroke="#d57a18" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="28" y="340" font-family="Arial, sans-serif" font-size="25" fill="#d57a18" font-weight="bold" text-anchor="start">improved</text>
+<text x="28" y="368" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">RGB batches -&gt; fine-tune</text>
+<text x="28" y="395" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">CNN</text>
+<rect x="315" y="309" width="270" height="100" rx="14" fill="#d57a18" fill-opacity=".055" stroke="#d57a18" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="328" y="340" font-family="Arial, sans-serif" font-size="25" fill="#d57a18" font-weight="bold" text-anchor="start">evaluate</text>
+<text x="328" y="368" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">Chosen models -&gt; test</text>
+<text x="328" y="395" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">metrics</text>
+<rect x="615" y="309" width="270" height="100" rx="14" fill="#d57a18" fill-opacity=".055" stroke="#d57a18" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="628" y="340" font-family="Arial, sans-serif" font-size="25" fill="#d57a18" font-weight="bold" text-anchor="start">robustness</text>
+<text x="628" y="368" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">Fixed corruptions -&gt;</text>
+<text x="628" y="395" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">scores</text>
+<rect x="915" y="309" width="270" height="100" rx="14" fill="#d57a18" fill-opacity=".055" stroke="#d57a18" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="928" y="340" font-family="Arial, sans-serif" font-size="25" fill="#d57a18" font-weight="bold" text-anchor="start">gallery</text>
+<text x="928" y="368" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">Saved errors -&gt;</text>
+<text x="928" y="395" font-family="Arial, sans-serif" font-size="19" fill="#102c46" font-weight="normal" text-anchor="start">thumbnails</text>
+<text x="15" y="438" font-family="Arial, sans-serif" font-size="21" fill="#53677a" font-weight="normal" text-anchor="start">baseline does not run check or split automatically. Those saved inputs must already exist.</text>
+</svg>

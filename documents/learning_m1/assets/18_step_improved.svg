@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="860" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">18 / pipeline.step_improved(): what runs and why</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Fine-tune a pretrained CNN; select its weights by validation performance.</text>
+<rect x="25" y="100" width="1150" height="90" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Read / require</text>
+<text x="40" y="159" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">split.csv + train/validation image files; cfg.improved; ImageNet weights on first pretrained construction.</text>
+<rect x="25" y="260" width="550" height="165" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">set_seed(); get_device(); _load_split()</text>
+<text x="40" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Set torch threads; choose CPU/CUDA; read classes.</text>
+<text x="40" y="343" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: establish repeatable setup</text>
+<path d="M575,340 L625,340" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="625" y="260" width="550" height="165" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">datasets.make_loader(train / val)</text>
+<text x="640" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">AerialDataset -&gt; transforms -&gt; DataLoader batches.</text>
+<text x="640" y="343" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: feed tensors and labels to the CNN</text>
+<path d="M900,425 L900,445" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M900,445 L300,445" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,445 L300,470" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="470" width="550" height="165" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="500" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">cnn.build_model(); cnn.train_model()</text>
+<text x="40" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">New 5-class head; AdamW -&gt; CE -&gt; backward -&gt; step.</text>
+<text x="40" y="553" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: adapt ImageNet weights to AIDER</text>
+<path d="M575,550 L625,550" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="625" y="470" width="550" height="165" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="500" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">save_cnn(); plot_history()</text>
+<text x="640" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Restore best val state; save state_dict and history.</text>
+<text x="640" y="553" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: keep best validation epoch, not merely last</text>
+<path d="M600,190 L600,225" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M600,225 L300,225" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,225 L300,260" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="700" width="1150" height="105" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="40" y="730" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Write / return</text>
+<text x="40" y="759" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">model_improved.pt; improved_val.json; improved_history.csv; training-curve PNG; timings.</text>
+<text x="40" y="783" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Needs split, not model_baseline.joblib. Both models are needed before evaluate.</text>
+</svg>

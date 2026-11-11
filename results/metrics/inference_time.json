@@ -1,0 +1,10 @@
+{
+  "baseline_ms_per_image": 10.420039054006338,
+  "improved_ms_per_image_cpu": 11.009271782822907,
+  "n_images_timed": 200,
+  "torch_threads": 8,
+  "model_file_mb": {
+    "baseline_model": 30.96,
+    "improved_model": 6.22
+  }
+}

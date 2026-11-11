@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="720" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">05 / Transfer learning: what is transferred and what changes</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Implemented in cnn.build_model() and cnn.train_model(); full network fine-tuning.</text>
+<rect x="25" y="105" width="350" height="145" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Before: ImageNet model</text>
+<text x="40" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">MobileNetV3-Small architecture</text>
+<text x="40" y="188" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Pretrained visual-layer weights</text>
+<text x="40" y="212" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Original classifier: 1000 outputs</text>
+<text x="40" y="236" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Loaded by torchvision</text>
+<rect x="425" y="105" width="350" height="145" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="440" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Replace the last layer</text>
+<text x="440" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">m.classifier[3] = nn.Linear(...)</text>
+<text x="440" y="188" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Same input width: 1024</text>
+<text x="440" y="212" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">New output width: 5</text>
+<text x="440" y="236" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">New head starts randomly</text>
+<rect x="825" y="105" width="350" height="145" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="840" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Fine-tune on AIDER</text>
+<text x="840" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">AdamW(model.parameters(), ...)</text>
+<text x="840" y="188" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">All layers can change</text>
+<text x="840" y="212" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Weighted cross-entropy</text>
+<text x="840" y="236" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">No frozen feature extractor</text>
+<path d="M375,170 L425,170" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M775,170 L825,170" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="340" width="250" height="120" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="370" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Forward pass</text>
+<text x="40" y="399" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">x [B,3,224,224]</text>
+<text x="40" y="422" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">model(x) -&gt; logits [B,5]</text>
+<text x="40" y="445" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Compare with labels y</text>
+<rect x="325" y="340" width="250" height="120" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="340" y="370" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Loss</text>
+<text x="340" y="399" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">CrossEntropyLoss</text>
+<text x="340" y="422" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Class-frequency weights</text>
+<text x="340" y="445" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">One scalar for this batch</text>
+<rect x="625" y="340" width="250" height="120" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="640" y="370" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Backpropagation</text>
+<text x="640" y="399" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">loss.backward()</text>
+<text x="640" y="423" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Compute gradients</text>
+<text x="640" y="447" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">No weight update yet</text>
+<rect x="925" y="340" width="250" height="120" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="940" y="370" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Update weights</text>
+<text x="940" y="399" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">opt.step()</text>
+<text x="940" y="423" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">AdamW changes weights</text>
+<text x="940" y="447" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Repeat for next batch</text>
+<path d="M275,400 L325,400" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M575,400 L625,400" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M875,400 L925,400" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="540" width="1150" height="115" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="570" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">After each epoch: validate without weight updates</text>
+<text x="40" y="599" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">predict_loader(): model.eval() + torch.no_grad() -&gt; validation macro-F1 -&gt; keep best state_dict</text>
+<text x="40" y="623" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">After 4 consecutive non-improving epochs: stop; restore best validation weights and save checkpoint.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="880" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">22 / SVM: library algorithm -&gt; fitted pipeline -&gt; five class scores</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">SVM is the method. sklearn.svm.SVC implements classification; SoftmaxSVC extends that Python class.</text>
+<rect x="25" y="105" width="550" height="145" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Training: learn from examples</text>
+<text x="40" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Xtr [4506,1796] + ytr [4506]</text>
+<text x="40" y="188" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">StandardScaler.fit learns column mean/std.</text>
+<text x="40" y="212" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">SoftmaxSVC.fit learns RBF decision boundaries.</text>
+<text x="40" y="236" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Support vectors help define these boundaries.</text>
+<rect x="625" y="105" width="550" height="145" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Why use it as a baseline?</text>
+<text x="640" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Works with fixed numerical descriptors.</text>
+<text x="640" y="188" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Tests how much colour and edges can explain.</text>
+<text x="640" y="212" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Uses a different approach from a learned CNN.</text>
+<text x="640" y="236" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">It is a reference, not a guaranteed best method.</text>
+<rect x="25" y="340" width="350" height="145" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="40" y="370" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">One new image</text>
+<text x="40" y="399" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">extract_features -&gt; [1796]</text>
+<text x="40" y="423" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">scaler.transform uses saved</text>
+<text x="40" y="447" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">training mean/std.</text>
+<text x="40" y="471" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Do not fit the scaler again.</text>
+<rect x="425" y="340" width="350" height="145" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="440" y="370" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">SVC multiclass internals</text>
+<text x="440" y="399" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">5 classes -&gt; 10 pairwise models</text>
+<text x="440" y="423" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">fire vs normal, fire vs flood, ...</text>
+<text x="440" y="447" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">decision_function_shape=&quot;ovr&quot;</text>
+<text x="440" y="471" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">aggregates into 5 class scores.</text>
+<rect x="825" y="340" width="350" height="145" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="840" y="370" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Choose and display</text>
+<text x="840" y="399" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">predict: argmax(scores)</text>
+<text x="840" y="423" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">classes_[index] -&gt; label</text>
+<text x="840" y="447" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">predict_proba: softmax(scores)</text>
+<text x="840" y="471" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">-&gt; 5 UI values summing to 1.</text>
+<path d="M375,410 L425,410" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M775,410 L825,410" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="590" width="1150" height="175" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="620" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Toy score example (not a recorded AIDER prediction)</text>
+<text x="40" y="649" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Class order: collapsed, fire, flood, normal, traffic. Scores [-1.0, 2.0, -0.5, 0.8, -0.8].</text>
+<text x="40" y="673" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">argmax is index 1 -&gt; fire. Softmax gives approximately [0.033, 0.669, 0.055, 0.202, 0.041].</text>
+<text x="40" y="697" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">The winning class stays fire because softmax preserves ordering. A normalised score is not calibration.</text>
+<text x="40" y="721" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Platt calibration would learn another mapping from labelled calibration data; this wrapper does not.</text>
+</svg>

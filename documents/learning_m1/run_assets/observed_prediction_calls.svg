@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1030" viewBox="0 0 1200 1030">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="1030" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">M1 / Observed serial validation prediction calls</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Runtime trace of fire/fire_image0009.jpg; selected function entries, with intermediate frames filtered.</text>
+<rect x="25" y="105" width="550" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">1 / Predictor.predict</text>
+<text x="40" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Nearest selected caller: diagnostic entry</text>
+<rect x="650" y="105" width="525" height="88" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="665" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Why this call?</text>
+<text x="665" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Return chosen label, score and output dictionary.</text>
+<path d="M575,149 L650,149" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,193 L300,225" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="225" width="550" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="255" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">2 / Predictor.predict_proba</text>
+<text x="40" y="284" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Nearest selected caller: Predictor.predict</text>
+<rect x="650" y="225" width="525" height="88" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="665" y="255" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Why this call?</text>
+<text x="665" y="284" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Convert image to baseline numerical inputs.</text>
+<path d="M575,269 L650,269" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,313 L300,345" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="345" width="550" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="375" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">3 / extract_features</text>
+<text x="40" y="404" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Nearest selected caller: Predictor.predict_proba</text>
+<rect x="650" y="345" width="525" height="88" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="665" y="375" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Why this call?</text>
+<text x="665" y="404" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Calculate fixed HSV/HOG descriptors.</text>
+<path d="M575,389 L650,389" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,433 L300,465" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="465" width="550" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="495" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">4 / Pipeline.predict_proba</text>
+<text x="40" y="524" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Nearest selected caller: Predictor.predict_proba</text>
+<rect x="650" y="465" width="525" height="88" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="665" y="495" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Why this call?</text>
+<text x="665" y="524" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Apply stored preprocessing and classifier in order.</text>
+<path d="M575,509 L650,509" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,553 L300,585" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="585" width="550" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="615" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">5 / StandardScaler.transform</text>
+<text x="40" y="644" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Nearest selected caller: Pipeline.predict_proba</text>
+<rect x="650" y="585" width="525" height="88" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="665" y="615" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Why this call?</text>
+<text x="665" y="644" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Use train-fitted column mean/std.</text>
+<path d="M575,629 L650,629" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,673 L300,705" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="705" width="550" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="735" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">6 / SoftmaxSVC.predict_proba</text>
+<text x="40" y="764" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Nearest selected caller: Pipeline.predict_proba</text>
+<rect x="650" y="705" width="525" height="88" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="665" y="735" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Why this call?</text>
+<text x="665" y="764" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Normalise SVM decision scores for display.</text>
+<path d="M575,749 L650,749" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,793 L300,825" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="825" width="550" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="855" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">7 / SoftmaxSVC.decision_function</text>
+<text x="40" y="884" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Nearest selected caller: SoftmaxSVC.predict_proba</text>
+<rect x="650" y="825" width="525" height="88" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="665" y="855" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Why this call?</text>
+<text x="665" y="884" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Aggregate pairwise evidence into five class scores.</text>
+<path d="M575,869 L650,869" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="30" y="995" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#53677a" text-anchor="start">The recorded result is fire with display score 0.670967. No fitting or parameter update occurs here.</text>
+</svg>

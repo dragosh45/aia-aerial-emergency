@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="690" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">From edges to local orientation summaries</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">HOG uses brightness changes. A cell is 16 x 16 pixels; one block normalises 2 x 2 cells.</text>
+<rect x="25" y="120" width="350" height="145" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="150" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Grayscale -&gt; gradients</text>
+<text x="40" y="179" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Measure direction and strength</text>
+<text x="40" y="203" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">of nearby brightness changes.</text>
+<text x="40" y="227" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Edges are patterns, not object</text>
+<text x="40" y="251" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">labels.</text>
+<rect x="425" y="120" width="350" height="145" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="440" y="150" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Cells -&gt; 9 direction bins</text>
+<text x="440" y="179" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Within each cell, accumulate</text>
+<text x="440" y="203" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">gradient strengths by direction.</text>
+<text x="440" y="227" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Unsigned angles span 0..180</text>
+<text x="440" y="251" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">degrees.</text>
+<rect x="825" y="120" width="350" height="145" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="840" y="150" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Overlapping blocks</text>
+<text x="840" y="179" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Normalise neighbouring 2 x 2 cells.</text>
+<text x="840" y="202" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Move by one cell to share context.</text>
+<text x="840" y="225" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">L2-Hys reduces contrast sensitivity.</text>
+<path d="M375,190 L425,190" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M775,190 L825,190" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="380" width="1150" height="155" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="410" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Why 1764 edge values?</text>
+<text x="40" y="439" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">128/16 = 8 cells along each axis; 2-cell blocks fit at 7 positions.</text>
+<text x="40" y="463" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">7 x 7 blocks x 2 x 2 cells x 9 directions = 1764 values. Add 32 HSV values -&gt; 1796 features.</text>
+<text x="40" y="487" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">The last classifier sees these numbers; no individual HOG cell receives a disaster label.</text>
+<text x="25" y="625" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#53677a" text-anchor="start">The HOG picture shows local gradient patterns; it is not a CNN activation map or a segmentation result.</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="100" viewBox="0 0 1200 100">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.8"/></marker></defs>
+<rect width="1200" height="100" fill="white"/>
+<rect x="12" y="12" width="93.4145810663765" height="34" fill="#1576b8"/>
+<rect x="105.4145810663765" y="12" width="95.24265505984766" height="34" fill="#d57a18"/>
+<rect x="200.65723612622418" y="12" width="96.15669205658324" height="34" fill="#5788a5"/>
+<rect x="296.81392818280744" y="12" width="802.5244831338412" height="34" fill="#008779"/>
+<rect x="1099.3384113166485" y="12" width="88.66158868335147" height="34" fill="#9a708f"/>
+<text x="12" y="83" font-family="Arial, sans-serif" font-size="24" fill="#1576b8" font-weight="bold" text-anchor="start">Collapsed 511</text>
+<text x="250" y="83" font-family="Arial, sans-serif" font-size="24" fill="#d57a18" font-weight="bold" text-anchor="start">Fire 521</text>
+<text x="488" y="83" font-family="Arial, sans-serif" font-size="24" fill="#5788a5" font-weight="bold" text-anchor="start">Flood 526</text>
+<text x="726" y="83" font-family="Arial, sans-serif" font-size="24" fill="#008779" font-weight="bold" text-anchor="start">Normal 4390</text>
+<text x="964" y="83" font-family="Arial, sans-serif" font-size="24" fill="#9a708f" font-weight="bold" text-anchor="start">Traffic 485</text>
+</svg>

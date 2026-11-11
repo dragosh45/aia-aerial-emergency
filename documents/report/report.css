@@ -1,0 +1,22 @@
+@page { size: A4; margin: 2.5cm 2.2cm 2.3cm 2.5cm; }
+body { font-family: "Times New Roman", "Liberation Serif", Times, serif; font-size: 12pt; line-height: 1.15; text-align: justify; color: #000; }
+h1, h2, h3 { font-family: inherit; page-break-after: avoid; break-after: avoid; }
+h2 { font-size: 15pt; margin: 18pt 0 6pt; }
+h3 { font-size: 13pt; margin: 12pt 0 4pt; }
+p, li { orphans: 3; widows: 3; }
+p { margin: 0 0 6pt; }
+table { border-collapse: collapse; width: 100%; margin: 4pt 0 10pt; font-size: 11pt; line-height: 1.1; page-break-inside: avoid; break-inside: avoid; }
+th, td { border: 0.6pt solid #444; padding: 2pt 4pt; text-align: left; vertical-align: top; }
+th { background: #eaeaea; }
+figure { margin: 8pt 0 10pt; text-align: center; page-break-inside: avoid; break-inside: avoid; }
+figure img { max-width: 100%; }
+figcaption { font-size: 11pt; font-style: italic; margin-top: 3pt; }
+code { font-family: "Liberation Mono", "Courier New", monospace; font-size: 10pt; }
+pre { font-size: 9.5pt; background: #f4f4f4; padding: 6pt; line-height: 1.1; white-space: pre-wrap; page-break-inside: avoid; }
+.titlepage { text-align: center; page-break-after: always; break-after: page; padding-top: 2cm; }
+.titlepage .uni { text-align: center; font-size: 12pt; }
+.maintitle { font-size: 22pt; margin: 3cm 0 0.5cm; }
+.titlepage .sub { text-align: center; font-size: 14pt; }
+.titlepage .authors { text-align: center; font-size: 13pt; margin: 1.5cm 0 2cm; }
+.warning { border: 1.2pt solid #b00020; background: #fff3f3; padding: 6pt 8pt; text-align: left; font-size: 11pt; margin: 8pt 0; }
+.appendix-start { page-break-before: always; break-before: page; }

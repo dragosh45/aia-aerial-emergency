@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="600" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">06 / Inference: a saved model answers a new image</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">python app/app.py --model baseline   OR   python app/app.py --model improved</text>
+<rect x="25" y="105" width="350" height="110" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Startup: build_demo(kind)</text>
+<text x="40" y="164" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">Predictor(model_path,kind)</text>
+<text x="40" y="185" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">Load bundle/checkpoint once</text>
+<text x="40" y="206" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">No fit(), backward() or step()</text>
+<rect x="425" y="105" width="350" height="110" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="440" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">User uploads a PIL image</text>
+<text x="440" y="164" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">Gradio button -&gt; run(img)</text>
+<text x="440" y="185" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">pred.predict(img)</text>
+<text x="440" y="206" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">-&gt; predict_proba(img)</text>
+<rect x="825" y="105" width="350" height="110" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="840" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Preprocess + model</text>
+<text x="840" y="164" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">Baseline: extract_features -&gt; pipeline</text>
+<text x="840" y="185" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">CNN: eval_transform -&gt; model</text>
+<text x="840" y="206" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">Five normalised scores</text>
+<path d="M375,160 L425,160" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M775,160 L825,160" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="335" width="550" height="145" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="40" y="365" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Predictor.predict(): Python dict</text>
+<text x="40" y="394" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">label: class name</text>
+<text x="40" y="418" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">score: largest model score</text>
+<text x="40" y="442" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">probabilities: {class_name: score} (API field name)</text>
+<text x="40" y="466" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">warning: academic-prototype text</text>
+<rect x="625" y="335" width="550" height="145" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="640" y="365" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Gradio output -&gt; human interpretation</text>
+<text x="640" y="394" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Predicted class + five scores + warning</text>
+<text x="640" y="418" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">A score of 0.95 is not a guarantee of correctness.</text>
+<text x="640" y="442" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Repeated inference on one image is not training.</text>
+<text x="640" y="466" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">No automatic emergency action is implemented.</text>
+<path d="M1000,215 L1000,275" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M1000,275 L300,275" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,275 L300,335" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M575,405 L625,405" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+</svg>

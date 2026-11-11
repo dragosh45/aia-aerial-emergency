@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="720" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">02 / Baseline: how one command becomes a trained classifier</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">python main.py baseline --config configs/config_study.yaml</text>
+<rect x="25" y="100" width="350" height="100" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">pipeline.step_baseline(cfg)</text>
+<text x="40" y="159" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">split.csv -&gt; train and val DataFrames</text>
+<text x="40" y="182" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">_paths(): data_root / rel_path</text>
+<rect x="425" y="100" width="350" height="100" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="440" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">features.extract_many(paths)</text>
+<text x="440" y="159" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">_one() -&gt; load_rgb() -&gt; extract_features()</text>
+<text x="440" y="180" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">joblib parallelises image processing</text>
+<path d="M375,150 L425,150" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="825" y="100" width="350" height="100" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="840" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">NumPy arrays</text>
+<text x="840" y="159" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Xtr [4506,1796], ytr [4506]</text>
+<text x="840" y="183" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Xva [965,1796], yva [965]</text>
+<path d="M775,150 L825,150" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="285" width="350" height="140" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="40" y="315" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">baseline.select_and_train()</text>
+<text x="40" y="344" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">For each of five candidates:</text>
+<text x="40" y="368" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">make_classifier().fit(Xtr,ytr)</text>
+<text x="40" y="392" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">predict(Xva) -&gt; macro-F1</text>
+<text x="40" y="416" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Keep the highest validation score</text>
+<rect x="425" y="285" width="350" height="140" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="440" y="315" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">sklearn Pipeline</text>
+<text x="440" y="344" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">StandardScaler.fit: train mean/std</text>
+<text x="440" y="368" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">SVM.fit: train decision boundaries</text>
+<text x="440" y="392" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Validation: transform + predict</text>
+<text x="440" y="416" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">No fitting on validation images</text>
+<path d="M375,350 L425,350" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M1000,200 L1000,240" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M1000,240 L200,240" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M200,240 L200,285" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="825" y="285" width="350" height="140" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="840" y="315" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Selected fitted object</text>
+<text x="840" y="344" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">StandardScaler + SoftmaxSVC</text>
+<text x="840" y="368" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">RBF kernel, C=1</text>
+<text x="840" y="392" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Already fitted on train only</text>
+<text x="840" y="416" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">No final train+val refit</text>
+<path d="M775,350 L825,350" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="510" width="550" height="125" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="40" y="540" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">save_baseline() -&gt; model_baseline.joblib</text>
+<text x="40" y="569" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">dict: pipeline, classes, feature_params</text>
+<text x="40" y="593" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">The saved model does not contain the original images.</text>
+<rect x="625" y="510" width="550" height="125" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="640" y="540" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">compute_metrics() -&gt; baseline_val.json</text>
+<text x="640" y="569" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">selected candidate + candidate scores + validation</text>
+<text x="640" y="593" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">metrics</text>
+<text x="640" y="617" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Also: feature dimension and total training time</text>
+<path d="M995,425 L995,475" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M995,475 L300,475" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,475 L300,510" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M995,475 L900,510" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+</svg>

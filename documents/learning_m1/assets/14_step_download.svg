@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="860" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">14 / pipeline.step_download(): what runs and why</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Obtain the original images before any image-processing stage.</text>
+<rect x="25" y="100" width="1150" height="90" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Read / require</text>
+<text x="40" y="159" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">cfg.data: url, md5, download_dir. data_root must point to the extracted class folders.</text>
+<rect x="25" y="260" width="550" height="165" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">_logger(cfg, &quot;download&quot;)</text>
+<text x="40" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">get_logger() opens a step log.</text>
+<text x="40" y="343" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: keep the command evidence</text>
+<path d="M575,340 L625,340" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="625" y="260" width="550" height="165" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">download_and_extract(...)</text>
+<text x="640" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">mkdir destination; md5_file(existing archive).</text>
+<text x="640" y="343" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: reuse only a matching archive</text>
+<path d="M900,425 L900,445" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M900,445 L300,445" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,445 L300,470" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="470" width="550" height="165" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="500" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">urlretrieve() + md5_file()</text>
+<text x="40" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">If needed, download with at most two attempts.</text>
+<text x="40" y="553" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: check bytes against expected MD5</text>
+<path d="M575,550 L625,550" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="625" y="470" width="550" height="165" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="500" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">ZipFile.extractall(dest)</text>
+<text x="640" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Extract image class folders under download_dir.</text>
+<text x="640" y="553" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: check needs real image files</text>
+<path d="M600,190 L600,225" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M600,225 L300,225" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,225 L300,260" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="700" width="1150" height="105" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="40" y="730" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Write / return</text>
+<text x="40" y="759" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">AIDER.zip + extracted class folders; download log. This does not change cfg.data.data_root.</text>
+<text x="40" y="783" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">No manifest or model is created here. Next: check.</text>
+</svg>

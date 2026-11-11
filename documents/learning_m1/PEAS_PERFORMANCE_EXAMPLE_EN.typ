@@ -1,0 +1,6 @@
+#set page(width: 960pt, height: 540pt, margin: 30pt)
+#set text(font: "Arial", fill: rgb("102c46"))
+#place(top + left, text(size: 12pt, fill: rgb("008779"), weight: "bold")[P IN PEAS · PERFORMANCE])
+#place(top + left, dy: 30pt, text(size: 28pt, weight: "bold")[How do we measure success?])
+#place(top + left, dy: 75pt, text(size: 17pt)[Macro-F1 balances precision and recall for each class, then gives all five classes equal weight.])
+#place(top + left, dy: 120pt, image("peas_assets/macro_f1_example.svg", width: 900pt, height: 350pt, fit: "contain"))

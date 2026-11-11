@@ -1,0 +1,24 @@
+{
+  "main_pages": 19,
+  "speaker_pages": 11,
+  "first_eight_slides_preserved": true,
+  "validation_results_and_errors_preserved": true,
+  "speaker_titles_match_all_slides": true,
+  "fonts": [
+    "Arial-BoldMT",
+    "ArialMT"
+  ],
+  "sizes_pt": [
+    9.0,
+    11.0,
+    16.0,
+    18.0,
+    20.0,
+    28.0,
+    30.0
+  ],
+  "body_clear_of_footers": true,
+  "new_model_illustrations_valid_xml": 4,
+  "no_model_execution": true,
+  "all_passed": true
+}

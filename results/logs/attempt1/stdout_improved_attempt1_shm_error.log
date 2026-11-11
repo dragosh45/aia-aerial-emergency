@@ -1,0 +1,57 @@
+
+===== STEP: improved =====
+2026-11-04 15:30:46,907 [INFO] improved: mobilenet_v3_small pretrained=True device=cpu threads=32 params=1,522,981
+Traceback (most recent call last):
+  File "/home/ubuntu/aia_aerial_emergency/main.py", line 57, in <module>
+    main()
+  File "/home/ubuntu/aia_aerial_emergency/main.py", line 53, in main
+    STEPS[s](cfg)
+  File "/home/ubuntu/aia_aerial_emergency/functions/pipeline.py", line 166, in step_improved
+    model, hist = cnn.train_model(model, trl, val, len(classes), c["epochs"], c["patience"], c["lr"],
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/aia_aerial_emergency/functions/cnn.py", line 65, in train_model
+    for x, y in train_loader:
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 725, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1531, in _next_data
+    return self._process_data(data, worker_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1569, in _process_data
+    data.reraise()
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/_utils.py", line 803, in reraise
+    raise exception
+RuntimeError: Caught RuntimeError in DataLoader worker process 0.
+Original Traceback (most recent call last):
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/utils/data/_utils/worker.py", line 375, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 57, in fetch
+    return self.collate_fn(data)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/utils/data/_utils/collate.py", line 401, in default_collate
+    return collate(batch, collate_fn_map=default_collate_fn_map)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/utils/data/_utils/collate.py", line 214, in collate
+    return [
+           ^
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/utils/data/_utils/collate.py", line 215, in <listcomp>
+    collate(samples, collate_fn_map=collate_fn_map)
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/utils/data/_utils/collate.py", line 155, in collate
+    return collate_fn_map[elem_type](batch, collate_fn_map=collate_fn_map)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/utils/data/_utils/collate.py", line 273, in collate_tensor_fn
+    storage = elem._typed_storage()._new_shared(numel, device=elem.device)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/storage.py", line 1220, in _new_shared
+    untyped_storage = torch.UntypedStorage._new_shared(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/computersetup/.pyenv/versions/3.11.17/lib/python3.11/site-packages/torch/storage.py", line 423, in _new_shared
+    return cls._new_using_fd_cpu(size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unable to allocate shared memory(shm) for file </torch_3187_3302711418_0>: No space left on device (28)
+
+
+real	0m5.757s
+user	0m11.076s
+sys	0m2.708s

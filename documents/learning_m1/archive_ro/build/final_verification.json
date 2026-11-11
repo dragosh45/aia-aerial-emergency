@@ -1,0 +1,44 @@
+{
+  "AIDER_LEARNING_GUIDE_RO.pdf": {
+    "pages": 13,
+    "words": 5989,
+    "outside_page_text": []
+  },
+  "FILE_MAP_RO.pdf": {
+    "pages": 5,
+    "words": 861,
+    "outside_page_text": []
+  },
+  "M1_PRESENTATION_EN.pdf": {
+    "pages": 10,
+    "words": 1313,
+    "outside_page_text": []
+  },
+  "M1_SPEAKER_NOTES_EN.pdf": {
+    "pages": 4,
+    "words": 1786,
+    "outside_page_text": []
+  },
+  "RUN_AND_OBSERVE_RO.pdf": {
+    "pages": 2,
+    "words": 651,
+    "outside_page_text": []
+  },
+  "source_annotations": {
+    "files": [
+      "main.py",
+      "functions/pipeline.py",
+      "functions/features.py",
+      "functions/baseline.py",
+      "functions/cnn.py",
+      "functions/datasets.py",
+      "functions/transforms.py",
+      "functions/split.py",
+      "functions/predict.py"
+    ],
+    "same_executable_ast": true,
+    "checked_with_python": "3.9.6"
+  },
+  "pipeline_execution": "Not run; no training or new model evaluation.",
+  "rehearsal_budget_seconds": 600
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="520" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">AIDER / Five classes, 6433 RGB images</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Source: saved manifest and data_summary.json; the full image dataset is not bundled here.</text>
+<text x="30" y="138" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#102c46" text-anchor="start">collapsed building</text>
+<rect x="305" y="115" width="86.1" height="34" rx="4" fill="#1576b8"/>
+<text x="1070" y="139" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#102c46" text-anchor="start">511</text>
+<text x="30" y="202" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#102c46" text-anchor="start">fire</text>
+<rect x="305" y="179" width="87.8" height="34" rx="4" fill="#1576b8"/>
+<text x="1070" y="203" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#102c46" text-anchor="start">521</text>
+<text x="30" y="266" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#102c46" text-anchor="start">flooded areas</text>
+<rect x="305" y="243" width="88.7" height="34" rx="4" fill="#1576b8"/>
+<text x="1070" y="267" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#102c46" text-anchor="start">526</text>
+<text x="30" y="330" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#102c46" text-anchor="start">normal</text>
+<rect x="305" y="307" width="740.0" height="34" rx="4" fill="#008779"/>
+<text x="1070" y="331" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#102c46" text-anchor="start">4390</text>
+<text x="30" y="394" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#102c46" text-anchor="start">traffic incident</text>
+<rect x="305" y="371" width="81.8" height="34" rx="4" fill="#1576b8"/>
+<text x="1070" y="395" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#102c46" text-anchor="start">485</text>
+<text x="30" y="470" font-family="Arial, sans-serif" font-size="21" font-weight="normal" fill="#53677a" text-anchor="start">Normal: 68.2% of all images. Report metrics that give every class equal weight.</text>
+</svg>

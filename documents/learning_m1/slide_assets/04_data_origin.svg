@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.8" /></marker></defs>
+<rect width="1200" height="300" fill="white" />
+<rect x="15" y="30" width="330" height="225" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2" />
+<text x="33" y="69" font-family="Arial" font-size="24.65753425" fill="#1576b8" font-weight="bold" text-anchor="start">Published AIDER dataset</text>
+<text x="33" y="108" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Christos Kyrkou · 2020</text>
+<text x="33" y="145" font-family="Arial" font-size="24.65753425" fill="#102c46" font-weight="bold" text-anchor="start">Online aerial imagery</text>
+<text x="33" y="182" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Images, video frames, news</text>
+<text x="33" y="223" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Available through Zenodo</text>
+<path d="M358,143 L403,143" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="415" y="30" width="345" height="225" rx="14" fill="#008779" fill-opacity=".055" stroke="#008779" stroke-width="2" />
+<text x="433" y="69" font-family="Arial" font-size="24.65753425" fill="#008779" font-weight="bold" text-anchor="start">AIDER.zip → five folders</text>
+<text x="433" y="111" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">collapsed_building   fire</text>
+<text x="433" y="146" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">flooded_areas   normal</text>
+<text x="433" y="181" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">traffic_incident</text>
+<text x="433" y="224" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Folder name = target label</text>
+<path d="M773,143 L818,143" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="830" y="30" width="355" height="225" rx="14" fill="#d57a18" fill-opacity=".055" stroke="#d57a18" stroke-width="2" />
+<text x="848" y="69" font-family="Arial" font-size="24.65753425" fill="#d57a18" font-weight="bold" text-anchor="start">Our local check</text>
+<text x="848" y="111" font-family="Arial" font-size="24.65753425" fill="#102c46" font-weight="bold" text-anchor="start">6,433 readable RGB images</text>
+<text x="848" y="148" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Manifest: path, label, size, hash</text>
+<text x="848" y="184" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Then make our grouped split</text>
+<text x="848" y="224" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Images have varied dimensions</text>
+<text x="18" y="292" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">We use the published images and labels; the demonstration is based on saved image files.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="675" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">One pixel contributes to three histograms</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Measured resized validation image: fire/fire_image0009.jpg | bin indices below are zero-based.</text>
+<rect x="25" y="115" width="95" height="95" rx="8" fill="#ffda3b" stroke="#53677a"/>
+<text x="145" y="140" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#102c46" text-anchor="start">A: pixel (86,74)</text>
+<text x="145" y="173" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#102c46" text-anchor="start">RGB [255, 218, 59] -&gt; HSV [34, 196, 255]</text>
+<text x="650" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#1576b8" text-anchor="start">H=34 -&gt; bin 2 [32..47] adds 1 count</text>
+<text x="650" y="165" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#008779" text-anchor="start">S=196 -&gt; bin 6 [192..223] adds 1 count</text>
+<text x="650" y="195" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#008779" text-anchor="start">V=255 -&gt; bin 7 [224..255] adds 1 count</text>
+<rect x="25" y="280" width="95" height="95" rx="8" fill="#645454" stroke="#53677a"/>
+<text x="145" y="305" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#102c46" text-anchor="start">B: pixel (2,30)</text>
+<text x="145" y="338" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#102c46" text-anchor="start">RGB [100, 84, 84] -&gt; HSV [0, 40, 100]</text>
+<text x="650" y="300" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#1576b8" text-anchor="start">H=0 -&gt; bin 0 [0..15] adds 1 count</text>
+<text x="650" y="330" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#008779" text-anchor="start">S=40 -&gt; bin 1 [32..63] adds 1 count</text>
+<text x="650" y="360" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#008779" text-anchor="start">V=100 -&gt; bin 3 [96..127] adds 1 count</text>
+<rect x="25" y="445" width="95" height="95" rx="8" fill="#251c1f" stroke="#53677a"/>
+<text x="145" y="470" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#102c46" text-anchor="start">C: pixel (18,117)</text>
+<text x="145" y="503" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#102c46" text-anchor="start">RGB [37, 28, 31] -&gt; HSV [240, 62, 37]</text>
+<text x="650" y="465" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#1576b8" text-anchor="start">H=240 -&gt; bin 15 [240..255] adds 1 count</text>
+<text x="650" y="495" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#008779" text-anchor="start">S=62 -&gt; bin 1 [32..63] adds 1 count</text>
+<text x="650" y="525" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#008779" text-anchor="start">V=37 -&gt; bin 1 [32..63] adds 1 count</text>
+<text x="25" y="645" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#d57a18" text-anchor="start">These bins describe colour, not disaster labels. The whole-image classifier is applied later.</text>
+</svg>

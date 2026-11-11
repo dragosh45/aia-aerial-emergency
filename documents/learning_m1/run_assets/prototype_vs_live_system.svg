@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="700" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">M1 / Current prototype and possible future drone integration</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">The solid top flow is implemented. The lower architecture is a proposal, not part of the current run.</text>
+<rect x="25" y="115" width="350" height="135" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="145" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Implemented input</text>
+<text x="40" y="174" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">User chooses an aerial image file</text>
+<text x="40" y="197" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Gradio receives a PIL image</text>
+<text x="40" y="220" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Local browser / local Python server</text>
+<rect x="425" y="115" width="350" height="135" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="440" y="145" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Implemented inference</text>
+<text x="440" y="174" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Predictor -&gt; descriptors + SVM</text>
+<text x="440" y="198" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">or CNN preprocessing + model</text>
+<text x="440" y="222" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Returns class name + model scores</text>
+<rect x="825" y="115" width="350" height="135" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="840" y="145" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Implemented output</text>
+<text x="840" y="174" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Display image, class and scores</text>
+<text x="840" y="198" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Human interprets the scene</text>
+<text x="840" y="222" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">No external alarm is transmitted</text>
+<path d="M375,180 L425,180" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M775,180 L825,180" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="385" width="350" height="155" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="415" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Possible future acquisition</text>
+<text x="40" y="444" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Drone camera -&gt; selected frames</text>
+<text x="40" y="468" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Add</text>
+<text x="40" y="492" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">telemetry/context/time/location</text>
+<text x="40" y="516" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Handle communication/link loss</text>
+<rect x="425" y="385" width="350" height="155" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="440" y="415" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Possible future service</text>
+<text x="440" y="444" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Edge inference or backend server</text>
+<text x="440" y="468" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Streaming/API ingestion and queues</text>
+<text x="440" y="492" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Logging and access control</text>
+<rect x="825" y="385" width="350" height="155" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="840" y="415" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Possible future alerting</text>
+<text x="840" y="444" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Define/validate alert rules</text>
+<text x="840" y="468" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Notify operator; store</text>
+<text x="840" y="492" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">image/context</text>
+<text x="840" y="516" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Acknowledge, review and respond</text>
+<path d="M375,465 L425,465" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M775,465 L825,465" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="30" y="630" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#53677a" text-anchor="start">A remote server is one deployment option. On-device/edge processing is another; neither is implemented here.</text>
+</svg>

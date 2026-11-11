@@ -1,0 +1,22 @@
+{
+  "main_pages": 17,
+  "unchanged_slides_4_to_16": {
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true,
+    "13": true,
+    "14": true,
+    "15": true,
+    "16": true
+  },
+  "future_system_on_slide_1": true,
+  "recognition_scope_on_slide_2": true,
+  "future_extension_optional_on_slide_17": true,
+  "speaker_notes_sections": 17
+}

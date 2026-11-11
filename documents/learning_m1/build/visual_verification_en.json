@@ -1,0 +1,70 @@
+{
+  "scope": "documentation, numerical illustration evidence and local browser interaction checks; no training or test inference",
+  "pdfs": {
+    "M1_PRESENTATION_EN": {
+      "pages": 20,
+      "outside_words": 0,
+      "broken_internal_links": 0,
+      "links": 1
+    },
+    "VISUAL_EXPLAINER_EN": {
+      "pages": 13,
+      "outside_words": 0,
+      "broken_internal_links": 0,
+      "links": 6
+    },
+    "M1_SPEAKER_NOTES_EN": {
+      "pages": 10,
+      "outside_words": 0,
+      "broken_internal_links": 0,
+      "links": 13
+    },
+    "AIDER_LEARNING_GUIDE_EN": {
+      "pages": 44,
+      "outside_words": 0,
+      "broken_internal_links": 0,
+      "links": 174
+    },
+    "DIAGRAM_ATLAS_EN": {
+      "pages": 43,
+      "outside_words": 0,
+      "broken_internal_links": 0,
+      "links": 0
+    },
+    "EXECUTION_STATUS_EN": {
+      "pages": 2,
+      "outside_words": 0,
+      "broken_internal_links": 0,
+      "links": 2
+    }
+  },
+  "timing_seconds": 600,
+  "pixel_A_verified": true,
+  "svg_xml_valid": 19,
+  "supplied_model_sha256": {
+    "model_baseline.joblib": "9967ae658571f878dda2159bbe957e2481c3a74ca049b34cfc49c701d75f93ff",
+    "model_improved.pt": "6f01c744e96cafeb0cc3ad33eeb814b4d871883256626a628521f02ce0f61686"
+  },
+  "browser": {
+    "self-test": {
+      "examples": 5,
+      "bin0": 0,
+      "bin255": 15,
+      "bin34": 2,
+      "countsOK": true,
+      "scoresOK": true
+    },
+    "browser-checks": {
+      "pixelA": true,
+      "coordinateInput": true,
+      "keyboard": true,
+      "canvasClick": true,
+      "scoreUnchanged": true,
+      "otherImage": true,
+      "reset": true,
+      "allPassed": true
+    },
+    "tested_delivered_data": true
+  },
+  "all_passed": true
+}

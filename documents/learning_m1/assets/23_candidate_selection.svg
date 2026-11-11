@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="850" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">23 / Candidate selection: what does the five-row table mean?</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Each row is a freshly trained Pipeline with one algorithm and one C value; test images are unused.</text>
+<rect x="25" y="105" width="1150" height="115" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Start from the same data</text>
+<text x="40" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Xtr/ytr = training descriptors and true labels; Xva/yva = validation descriptors and true labels.</text>
+<text x="40" y="188" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Candidate settings come from cfg.baseline.candidates. best starts as None; table starts empty.</text>
+<rect x="25" y="270" width="500" height="64" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="300" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">1 / Logistic regression C=0.01</text>
+<text x="555" y="300" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#008779" text-anchor="start">0.5274</text>
+<text x="700" y="300" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#102c46" text-anchor="start">First fitted pipeline becomes best</text>
+<rect x="25" y="350" width="500" height="64" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="380" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">2 / Logistic regression C=0.1</text>
+<text x="555" y="380" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#008779" text-anchor="start">0.5139</text>
+<text x="700" y="380" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#102c46" text-anchor="start">Lower score -&gt; keep first object</text>
+<rect x="25" y="430" width="500" height="64" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="460" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">3 / Logistic regression C=1</text>
+<text x="555" y="460" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#008779" text-anchor="start">0.4972</text>
+<text x="700" y="460" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#102c46" text-anchor="start">Lower score -&gt; keep first object</text>
+<rect x="25" y="510" width="500" height="64" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="40" y="540" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">4 / RBF-SVM C=1</text>
+<text x="555" y="540" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#008779" text-anchor="start">0.6175</text>
+<text x="700" y="540" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#102c46" text-anchor="start">Higher score -&gt; replace best object</text>
+<rect x="25" y="590" width="500" height="64" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="620" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">5 / RBF-SVM C=10</text>
+<text x="555" y="620" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#008779" text-anchor="start">0.5777</text>
+<text x="700" y="620" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#102c46" text-anchor="start">Lower score -&gt; keep RBF-SVM C=1</text>
+<rect x="25" y="720" width="1150" height="90" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="40" y="750" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Return best[0], best[1], table</text>
+<text x="40" y="779" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">best[0] is the fitted scaler+classifier object; best[1] records its settings/score. Save that object.</text>
+</svg>

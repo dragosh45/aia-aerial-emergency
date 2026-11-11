@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="980" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">M1 / Actual local run: commands -&gt; functions -&gt; files</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">8 November 2026, Python 3.12.14; all paths below are inside this workspace.</text>
+<rect x="25" y="125" width="540" height="130" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="155" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">download command</text>
+<text x="40" y="184" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">main -&gt; step_download -&gt; download_and_extract</text>
+<rect x="635" y="125" width="540" height="130" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="650" y="155" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Generated in this run</text>
+<text x="650" y="184" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">AIDER.zip MD5 verified; extracted 6433 JPEGs</text>
+<path d="M565,190 L635,190" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,255 L300,305" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="305" width="540" height="130" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="335" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">check command</text>
+<text x="40" y="364" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">step_check -&gt; build_manifest -&gt; duplicate clusters</text>
+<rect x="635" y="305" width="540" height="130" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="650" y="335" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Generated in this run</text>
+<text x="650" y="364" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">manifest.csv: 6433 rows; 0 unreadable; 6023 groups</text>
+<path d="M565,370 L635,370" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,435 L300,485" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="485" width="540" height="130" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="515" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">split command</text>
+<text x="40" y="544" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">step_split -&gt; grouped_stratified_split -&gt; overlap check</text>
+<rect x="635" y="485" width="540" height="130" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="650" y="515" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Generated in this run</text>
+<text x="650" y="544" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">split.csv: train 4506 / val 965 / test 962</text>
+<path d="M565,550 L635,550" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,615 L300,665" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="665" width="540" height="130" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="695" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">baseline command</text>
+<text x="40" y="724" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">step_baseline -&gt; extract_many -&gt; select_and_train</text>
+<rect x="635" y="665" width="540" height="130" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="650" y="695" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Generated in this run</text>
+<text x="650" y="724" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">1796 features/image; fitted winning Pipeline + val JSON</text>
+<path d="M565,730 L635,730" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="30" y="900" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#53677a" text-anchor="start">Real AIDER CNN training and final test evaluation were not run. Test assignments remain reserved.</text>
+</svg>

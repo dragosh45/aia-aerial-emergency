@@ -1,0 +1,95 @@
+{
+  "rel_path": "fire/fire_image0009.jpg",
+  "true_label": "fire",
+  "true_id": 1,
+  "split": "val",
+  "original_size": [
+    360,
+    360
+  ],
+  "manifest_row": {
+    "rel_path": "fire/fire_image0009.jpg",
+    "label": "fire",
+    "size_bytes": "15317",
+    "sha256": "89f463d40e38928ef5a654701d66359d3a997302bd83b44a78c9933bb9560a91",
+    "readable": "True",
+    "width": "360",
+    "height": "360",
+    "mode": "RGB",
+    "error": "",
+    "phash": "966b29d78c2dd291",
+    "cluster_id": "519",
+    "cluster_size": "1"
+  },
+  "split_row": {
+    "rel_path": "fire/fire_image0009.jpg",
+    "label": "fire",
+    "sha256": "89f463d40e38928ef5a654701d66359d3a997302bd83b44a78c9933bb9560a91",
+    "cluster_id": "519",
+    "cluster_size": "1",
+    "split": "val"
+  },
+  "feature_shape": [
+    1796
+  ],
+  "feature_dtype": "float32",
+  "feature_first_8": [
+    0.35809326171875,
+    0.10516357421875,
+    0.01873779296875,
+    0.0009765625,
+    0.000244140625,
+    6.103515625e-05,
+    0.00018310546875,
+    0.0
+  ],
+  "first_4_scaler_means": [
+    0.11430033122069878,
+    0.1668749528623294,
+    0.0846589855019696,
+    0.07975479850650521
+  ],
+  "first_4_scaler_stds": [
+    0.15246405040088523,
+    0.19548420420502297,
+    0.10657792524721653,
+    0.1150169851782592
+  ],
+  "scaled_first_8": [
+    1.5990190505981445,
+    -0.3156847655773163,
+    -0.6185258030891418,
+    -0.6849269866943359,
+    -0.5294020771980286,
+    -0.5663522481918335,
+    -0.5663230419158936,
+    -0.47919484972953796
+  ],
+  "decision_scores": {
+    "collapsed_building": 3.212465303401251,
+    "fire": 4.262505029398927,
+    "flooded_areas": -0.2693807828992099,
+    "normal": 1.9323547083650157,
+    "traffic_incident": 0.833563362915417
+  },
+  "display_scores": {
+    "collapsed_building": 0.2347873060061951,
+    "fire": 0.6709668618141967,
+    "flooded_areas": 0.007219848268105403,
+    "normal": 0.06527240953894568,
+    "traffic_incident": 0.02175357437255711
+  },
+  "predicted_label": "fire",
+  "correct": true,
+  "svm_support_vectors_shape": [
+    3873,
+    1796
+  ],
+  "svm_n_support": [
+    340,
+    354,
+    365,
+    2480,
+    334
+  ]
+}

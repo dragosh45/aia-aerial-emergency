@@ -1,0 +1,19 @@
+{
+  "python": "3.11.17",
+  "platform": "Linux-6.17.0-1019-aws-x86_64-with-glibc2.36",
+  "cpu_count": 32,
+  "cgroup_cpu_max": "8000000 1000000",
+  "effective_cpus_cgroup": 8.0,
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "sklearn": "1.9.1",
+  "skimage": "0.26.0",
+  "PIL": "12.3.0",
+  "imagehash": "4.3.2",
+  "torch": "2.14.1+cpu",
+  "torchvision": "0.29.1+cpu",
+  "matplotlib": "3.11.2",
+  "gradio": "6.31.0",
+  "cuda_available": false,
+  "torch_num_threads": 16
+}

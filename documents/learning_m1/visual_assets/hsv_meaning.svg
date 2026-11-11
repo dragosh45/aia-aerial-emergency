@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="580" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">HSV: three different questions about one pixel</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Controlled colour examples: vary one property while holding the other two fixed.</text>
+<text x="25" y="125" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#102c46" text-anchor="start">Hue: which colour family?</text>
+<text x="25" y="157" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Change H; hold saturation and value fixed.</text>
+<rect x="630" y="105" width="44" height="74" fill="#e61717"/>
+<rect x="674" y="105" width="44" height="74" fill="#e67e17"/>
+<rect x="718" y="105" width="44" height="74" fill="#e6e617"/>
+<rect x="762" y="105" width="44" height="74" fill="#7ee617"/>
+<rect x="806" y="105" width="44" height="74" fill="#17e617"/>
+<rect x="850" y="105" width="44" height="74" fill="#17e67e"/>
+<rect x="894" y="105" width="44" height="74" fill="#17e6e6"/>
+<rect x="938" y="105" width="44" height="74" fill="#177ee6"/>
+<rect x="982" y="105" width="44" height="74" fill="#1717e6"/>
+<rect x="1026" y="105" width="44" height="74" fill="#7e17e6"/>
+<rect x="1070" y="105" width="44" height="74" fill="#e617e6"/>
+<rect x="1114" y="105" width="44" height="74" fill="#e6177e"/>
+<text x="25" y="275" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#102c46" text-anchor="start">Saturation: colourful or grey?</text>
+<text x="25" y="307" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Change S; hold orange hue and value fixed.</text>
+<rect x="630" y="255" width="44" height="74" fill="#cccccc"/>
+<rect x="674" y="255" width="44" height="74" fill="#ccc2b9"/>
+<rect x="718" y="255" width="44" height="74" fill="#ccb8a7"/>
+<rect x="762" y="255" width="44" height="74" fill="#ccad94"/>
+<rect x="806" y="255" width="44" height="74" fill="#cca382"/>
+<rect x="850" y="255" width="44" height="74" fill="#cc996f"/>
+<rect x="894" y="255" width="44" height="74" fill="#cc8f5d"/>
+<rect x="938" y="255" width="44" height="74" fill="#cc854a"/>
+<rect x="982" y="255" width="44" height="74" fill="#cc7a38"/>
+<rect x="1026" y="255" width="44" height="74" fill="#cc7025"/>
+<rect x="1070" y="255" width="44" height="74" fill="#cc6613"/>
+<rect x="1114" y="255" width="44" height="74" fill="#cc5c00"/>
+<text x="25" y="425" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#102c46" text-anchor="start">Value: dark or bright?</text>
+<text x="25" y="457" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Change V; hold hue and saturation fixed.</text>
+<rect x="630" y="405" width="44" height="74" fill="#000000"/>
+<rect x="674" y="405" width="44" height="74" fill="#170c02"/>
+<rect x="718" y="405" width="44" height="74" fill="#2e1705"/>
+<rect x="762" y="405" width="44" height="74" fill="#462307"/>
+<rect x="806" y="405" width="44" height="74" fill="#5d2f09"/>
+<rect x="850" y="405" width="44" height="74" fill="#743b0c"/>
+<rect x="894" y="405" width="44" height="74" fill="#8b460e"/>
+<rect x="938" y="405" width="44" height="74" fill="#a25210"/>
+<rect x="982" y="405" width="44" height="74" fill="#b95e13"/>
+<rect x="1026" y="405" width="44" height="74" fill="#d16915"/>
+<rect x="1070" y="405" width="44" height="74" fill="#e87517"/>
+<rect x="1114" y="405" width="44" height="74" fill="#ff8119"/>
+<text x="25" y="555" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#53677a" text-anchor="start">This project uses HSV (Value), not HSL (Lightness). With very low saturation, hue is not visually meaningful.</text>
+</svg>

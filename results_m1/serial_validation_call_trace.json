@@ -1,0 +1,67 @@
+{
+  "scope": "One serial validation-image prediction using the fitted local baseline; no refitting or test data. Intermediate library calls are filtered, so caller is the nearest selected enclosing function.",
+  "rel_path": "fire/fire_image0009.jpg",
+  "calls": [
+    {
+      "sequence": 1,
+      "caller": "diagnostic entry",
+      "callee": "Predictor.predict",
+      "file": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/functions/predict.py",
+      "line": 43
+    },
+    {
+      "sequence": 2,
+      "caller": "Predictor.predict",
+      "callee": "Predictor.predict_proba",
+      "file": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/functions/predict.py",
+      "line": 35
+    },
+    {
+      "sequence": 3,
+      "caller": "Predictor.predict_proba",
+      "callee": "extract_features",
+      "file": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/functions/features.py",
+      "line": 12
+    },
+    {
+      "sequence": 4,
+      "caller": "Predictor.predict_proba",
+      "callee": "Pipeline.predict_proba",
+      "file": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/.venv/lib/python3.12/site-packages/sklearn/pipeline.py",
+      "line": 882
+    },
+    {
+      "sequence": 5,
+      "caller": "Pipeline.predict_proba",
+      "callee": "StandardScaler.transform",
+      "file": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_data.py",
+      "line": 1092
+    },
+    {
+      "sequence": 6,
+      "caller": "Pipeline.predict_proba",
+      "callee": "SoftmaxSVC.predict_proba",
+      "file": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/functions/baseline.py",
+      "line": 24
+    },
+    {
+      "sequence": 7,
+      "caller": "SoftmaxSVC.predict_proba",
+      "callee": "SoftmaxSVC.decision_function",
+      "file": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/.venv/lib/python3.12/site-packages/sklearn/svm/_base.py",
+      "line": 795
+    }
+  ],
+  "prediction": {
+    "label": "fire",
+    "score": 0.6709668618141967,
+    "probabilities": {
+      "collapsed_building": 0.2347873060061951,
+      "fire": 0.6709668618141967,
+      "flooded_areas": 0.007219848268105403,
+      "normal": 0.06527240953894568,
+      "traffic_incident": 0.02175357437255711
+    },
+    "warning": "ATENTIE: scorul afisat este iesirea modelului (softmax), NU o certitudine sau o probabilitate calibrata. Prototip academic - NU se foloseste pentru decizii operationale de urgenta."
+  }
+}

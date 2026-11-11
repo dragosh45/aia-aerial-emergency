@@ -1,0 +1,19 @@
+{
+  "later_slide_bodies_preserved": {
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true,
+    "13": true,
+    "14": true,
+    "15": true,
+    "16": true,
+    "17": true
+  },
+  "header_removed_all_main_slides": true,
+  "slide_2_has_no_implementation_tools": true,
+  "notes_start_at_slide_1": true,
+  "main_pages": 17,
+  "resume_review_at_slide": 8
+}

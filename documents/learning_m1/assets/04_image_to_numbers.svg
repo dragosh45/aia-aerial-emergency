@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="670" viewBox="0 0 1200 670">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="670" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">04 / Image -&gt; numbers -&gt; prediction</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">The baseline uses fixed descriptors. The CNN learns its visual features.</text>
+<rect x="30" y="110" width="250" height="120" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="45" y="140" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">JPEG -&gt; PIL.Image</text>
+<text x="45" y="169" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">RGB image: H x W x 3</text>
+<text x="45" y="190" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">Pixel values: integers 0..255</text>
+<text x="45" y="211" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">Label comes from folder</text>
+<rect x="350" y="110" width="360" height="120" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="365" y="140" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Baseline: 128 x 128 RGB</text>
+<text x="365" y="169" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">HSV histograms: 16 + 8 + 8 = 32</text>
+<text x="365" y="193" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Grayscale HOG: 1764</text>
+<text x="365" y="217" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Concatenate -&gt; float32 [1796]</text>
+<rect x="800" y="110" width="370" height="120" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="815" y="140" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Fitted scaler -&gt; RBF-SVM</text>
+<text x="815" y="169" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Batch X: [N,1796]</text>
+<text x="815" y="193" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Decision scores: [N,5]</text>
+<text x="815" y="217" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">argmax -&gt; class ID -&gt; class name</text>
+<path d="M280,165 L350,165" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M710,165 L800,165" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="350" y="335" width="360" height="140" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="365" y="365" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">CNN preprocessing: 224 x 224</text>
+<text x="365" y="394" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Resize -&gt; optional train augmentation</text>
+<text x="365" y="417" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">ToTensor: [3,224,224] float32</text>
+<text x="365" y="440" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Divide by 255, then normalise</text>
+<text x="365" y="463" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Batch: [B,3,224,224]</text>
+<rect x="800" y="335" width="370" height="140" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="815" y="365" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">MobileNetV3-Small</text>
+<text x="815" y="394" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Learned feature maps -&gt; pool -&gt; head</text>
+<text x="815" y="418" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Logits: [B,5]</text>
+<text x="815" y="442" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">CE(logits,y): training loss</text>
+<text x="815" y="466" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Softmax + argmax: inference</text>
+<path d="M160,230 L160,405" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M160,405 L350,405" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M710,405 L800,405" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="30" y="540" font-family="Arial, sans-serif" font-size="20" font-weight="normal" fill="#102c46" text-anchor="start">y: [B] integer class IDs, e.g. fire = 1. Labels are targets, never an input image channel.</text>
+<text x="30" y="580" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#53677a" text-anchor="start">Implementation detail: make_loader caches resized PIL images; eval_transform resizes again.</text>
+<text x="30" y="610" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#53677a" text-anchor="start">The demo directly resizes the original PIL image. Do not assume bit-for-bit identical preprocessing.</text>
+</svg>

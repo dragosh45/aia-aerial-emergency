@@ -1,0 +1,188 @@
+path,bytes,purpose
+.DS_Store,6148,"macOS filesystem metadata, unrelated to classification."
+.gitignore,356,"Excludes raw data, caches and generated galleries from version control."
+LOG.md,2836,Original team log; weekly activity fields are still templates.
+README.md,11428,"Original overview, installation instructions, commands and reference results."
+RUN_EVIDENCE.md,6777,"Provenance, environment, commands, timing and failed attempts of the supplied run."
+app/app.py,1862,Separate local Gradio entry point; loads a saved model and classifies uploaded images.
+configs/config.yaml,2129,"Default data/output paths, seed, split, feature settings and model hyperparameters."
+configs/config_m1.yaml,2257,Auxiliary original project artifact.
+data/README.md,2184,"Original AIDER source, class descriptions, citations and dataset limitations."
+data/download_aider.py,1196,Alternative CLI entry for downloading and verifying the dataset archive.
+documents/.DS_Store,6148,"Original requirement matrix, plan, study note or presentation outline."
+documents/00_Matrice_conformitate.md,13920,"Original requirement matrix, plan, study note or presentation outline."
+documents/01_Plan_W1-W14.md,37776,"Original requirement matrix, plan, study note or presentation outline."
+documents/Ghid_rulare_pas_cu_pas.md,12625,"Original requirement matrix, plan, study note or presentation outline."
+documents/M1_Prezentare_10min.md,3679,"Original requirement matrix, plan, study note or presentation outline."
+documents/M2_Demonstratie.md,4597,"Original requirement matrix, plan, study note or presentation outline."
+documents/README.md,2021,"Original requirement matrix, plan, study note or presentation outline."
+documents/Scenariu_video_2-3min.md,2795,"Original requirement matrix, plan, study note or presentation outline."
+documents/W01_Fisa_echipa.md,2504,"Original requirement matrix, plan, study note or presentation outline."
+documents/W02_Problema_azi.md,5782,"Original requirement matrix, plan, study note or presentation outline."
+documents/W03_Fisa_specificatii.md,7940,"Original requirement matrix, plan, study note or presentation outline."
+documents/W14_Prezentare_finala.md,6522,"Original requirement matrix, plan, study note or presentation outline."
+documents/logs/AI_TOOL_RUN_2026-11-04.md,3205,"Original requirement matrix, plan, study note or presentation outline."
+documents/logs/README.md,2476,"Original requirement matrix, plan, study note or presentation outline."
+documents/logs/W01.md,2917,Original weekly plan and blank fields for actual team activity.
+documents/logs/W02.md,2601,Original weekly plan and blank fields for actual team activity.
+documents/logs/W03.md,2490,Original weekly plan and blank fields for actual team activity.
+documents/logs/W04.md,2807,Original weekly plan and blank fields for actual team activity.
+documents/logs/W05.md,2601,Original weekly plan and blank fields for actual team activity.
+documents/logs/W06.md,2462,Original weekly plan and blank fields for actual team activity.
+documents/logs/W07.md,2044,Original weekly plan and blank fields for actual team activity.
+documents/logs/W08.md,2275,Original weekly plan and blank fields for actual team activity.
+documents/logs/W09.md,2566,Original weekly plan and blank fields for actual team activity.
+documents/logs/W10.md,2495,Original weekly plan and blank fields for actual team activity.
+documents/logs/W11.md,2699,Original weekly plan and blank fields for actual team activity.
+documents/logs/W12.md,2080,Original weekly plan and blank fields for actual team activity.
+documents/logs/W13.md,2555,Original weekly plan and blank fields for actual team activity.
+documents/logs/W14.md,1956,Original weekly plan and blank fields for actual team activity.
+documents/report/Final_Report_DRAFT.html,45108,Original English technical-report draft with team placeholders.
+documents/report/Final_Report_DRAFT.md,34023,Original English technical-report draft with team placeholders.
+documents/report/Final_Report_DRAFT.pdf,537803,Original English technical-report draft with team placeholders.
+documents/report/build_pdf.py,2464,Build the original report through pandoc and Playwright/Chromium.
+documents/report/figures/per_class_f1.png,45964,"Saved data exploration, model evaluation or report figure."
+documents/report/figures/pipeline_diagram.png,103065,"Saved data exploration, model evaluation or report figure."
+documents/report/figures/robustness.png,44501,"Saved data exploration, model evaluation or report figure."
+documents/report/make_figures.py,3733,Create original report figures from saved experiment metrics.
+documents/report/report.css,1654,HTML/PDF styles for the original technical report.
+functions/__init__.py,113,Marks functions as a Python package.
+functions/baseline.py,3871,"Create fresh scaler/classifier candidates, fit on train and select using validation F1."
+functions/cnn.py,5331,"Construct MobileNet/EfficientNet, fine-tune, validate and save/restore model weights."
+functions/datasets.py,3128,Paths -> PIL images -> tensor/label pairs -> PyTorch DataLoader batches.
+functions/download.py,1641,"Download AIDER.zip, check its MD5 and extract class folders."
+functions/duplicates.py,4984,Compute exact/perceptual matches and join them into union-find clusters.
+functions/features.py,2447,PIL image -> HSV histograms and HOG -> 1796-value NumPy descriptor.
+functions/manifest.py,2947,"Scan images for paths, labels, dimensions, readability and exact file hashes."
+functions/metrics.py,3702,"Accuracy, macro-F1, per-class metrics and saved plots."
+functions/pipeline.py,16712,Orchestrate each stage and persist its artifacts under configured output directories.
+functions/predict.py,2107,"Predictor loads a fitted model and returns class, scores and warning for one image."
+functions/split.py,2846,Assign whole clusters to subsets and check overlaps; approximate class stratification.
+functions/synthetic.py,2005,Create artificial images for tests; these are not AIDER observations.
+functions/transforms.py,2251,Train-only augmentation; evaluation resize/normalisation; robustness corruptions.
+functions/utils.py,4213,"Read YAML, resolve output paths, seed generators, write JSON/logs and capture environment."
+main.py,3994,"CLI entry point: parse inputs, load settings, seed generators and dispatch stages."
+models/README.md,1130,"Describes saved artifacts, metadata and alphabetical class order."
+models/model_baseline.joblib,30956397,Fitted sklearn scaler/classifier plus classes and HSV/HOG feature settings.
+models/model_improved.pt,6224365,"CNN state_dict plus architecture, class names and image-size metadata."
+requirements.txt,359,Python dependencies and minimum version constraints.
+results/data_checks/corrupted_images.csv,66,"Saved image-integrity scan, manifest or duplicate analysis."
+results/data_checks/data_summary.json,1046,"Saved image-integrity scan, manifest or duplicate analysis."
+results/data_checks/duplicate_pairs.csv,53062,"Saved image-integrity scan, manifest or duplicate analysis."
+results/data_checks/manifest.csv,988325,"Saved image-integrity scan, manifest or duplicate analysis."
+results/environment.json,464,Software versions and hardware recorded for the supplied run.
+results/figures/class_distribution.png,42131,"Saved data exploration, model evaluation or report figure."
+results/figures/confusion_baseline_test.png,83725,"Saved data exploration, model evaluation or report figure."
+results/figures/confusion_improved_test.png,77453,"Saved data exploration, model evaluation or report figure."
+results/figures/improved_training_curve.png,42955,"Saved data exploration, model evaluation or report figure."
+results/gallery/baseline/000_true-collapsed_building_pred-normal.jpg,3942,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/001_true-collapsed_building_pred-normal.jpg,5301,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/002_true-collapsed_building_pred-normal.jpg,5167,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/003_true-collapsed_building_pred-normal.jpg,4453,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/004_true-collapsed_building_pred-traffic_incident.jpg,4413,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/005_true-collapsed_building_pred-normal.jpg,4468,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/006_true-collapsed_building_pred-traffic_incident.jpg,3990,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/007_true-collapsed_building_pred-traffic_incident.jpg,4651,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/008_true-collapsed_building_pred-flooded_areas.jpg,3480,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/009_true-collapsed_building_pred-normal.jpg,4416,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/010_true-collapsed_building_pred-traffic_incident.jpg,4330,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/011_true-collapsed_building_pred-fire.jpg,2408,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/012_true-collapsed_building_pred-normal.jpg,4776,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/013_true-collapsed_building_pred-normal.jpg,5779,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/014_true-collapsed_building_pred-fire.jpg,4705,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/015_true-collapsed_building_pred-normal.jpg,4279,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/016_true-collapsed_building_pred-normal.jpg,4022,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/017_true-collapsed_building_pred-traffic_incident.jpg,2673,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/018_true-collapsed_building_pred-normal.jpg,6294,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/019_true-collapsed_building_pred-normal.jpg,5501,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/020_true-collapsed_building_pred-traffic_incident.jpg,5490,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/021_true-collapsed_building_pred-normal.jpg,4434,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/022_true-collapsed_building_pred-flooded_areas.jpg,4712,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/023_true-collapsed_building_pred-normal.jpg,5612,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/024_true-collapsed_building_pred-fire.jpg,2931,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/025_true-collapsed_building_pred-flooded_areas.jpg,3864,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/026_true-fire_pred-normal.jpg,2859,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/027_true-fire_pred-flooded_areas.jpg,4195,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/028_true-fire_pred-traffic_incident.jpg,1937,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/029_true-fire_pred-normal.jpg,3674,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/030_true-fire_pred-normal.jpg,2513,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/031_true-fire_pred-normal.jpg,2686,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/032_true-fire_pred-normal.jpg,1934,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/033_true-fire_pred-normal.jpg,3737,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/034_true-fire_pred-normal.jpg,4024,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/035_true-fire_pred-normal.jpg,2755,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/036_true-fire_pred-traffic_incident.jpg,4365,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/037_true-fire_pred-normal.jpg,2297,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/038_true-fire_pred-normal.jpg,2504,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/baseline/039_true-fire_pred-normal.jpg,3466,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/000_true-collapsed_building_pred-normal.jpg,3942,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/001_true-collapsed_building_pred-traffic_incident.jpg,5167,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/002_true-collapsed_building_pred-normal.jpg,3864,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/003_true-fire_pred-normal.jpg,3674,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/004_true-fire_pred-normal.jpg,3671,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/005_true-fire_pred-normal.jpg,2600,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/006_true-fire_pred-normal.jpg,2013,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/007_true-flooded_areas_pred-normal.jpg,3697,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/008_true-flooded_areas_pred-normal.jpg,3293,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/009_true-normal_pred-flooded_areas.jpg,2297,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/010_true-normal_pred-collapsed_building.jpg,5224,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/011_true-normal_pred-flooded_areas.jpg,4215,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/012_true-normal_pred-flooded_areas.jpg,2960,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/013_true-normal_pred-collapsed_building.jpg,6370,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/014_true-normal_pred-flooded_areas.jpg,5611,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/015_true-normal_pred-collapsed_building.jpg,6222,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/016_true-normal_pred-traffic_incident.jpg,3971,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/017_true-normal_pred-traffic_incident.jpg,3856,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/018_true-normal_pred-traffic_incident.jpg,5219,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/019_true-normal_pred-flooded_areas.jpg,4944,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/020_true-normal_pred-flooded_areas.jpg,5297,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/021_true-normal_pred-collapsed_building.jpg,5790,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/022_true-normal_pred-collapsed_building.jpg,5286,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/023_true-normal_pred-collapsed_building.jpg,4959,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/024_true-normal_pred-collapsed_building.jpg,4406,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/025_true-traffic_incident_pred-normal.jpg,3989,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/026_true-traffic_incident_pred-normal.jpg,4756,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/027_true-traffic_incident_pred-collapsed_building.jpg,3131,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/028_true-traffic_incident_pred-collapsed_building.jpg,6189,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/029_true-traffic_incident_pred-normal.jpg,4400,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/030_true-traffic_incident_pred-normal.jpg,4005,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/031_true-traffic_incident_pred-normal.jpg,4775,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/032_true-traffic_incident_pred-flooded_areas.jpg,3477,Saved error thumbnail; filename gives true and predicted classes.
+results/gallery/improved/033_true-traffic_incident_pred-normal.jpg,4419,Saved error thumbnail; filename gives true and predicted classes.
+results/logs/attempt1/baseline_attempt1_calibrated_svm.log,750,"Evidence of an earlier or unsuccessful attempt, not final selected results."
+results/logs/attempt1/baseline_val_attempt1.json,2044,"Evidence of an earlier or unsuccessful attempt, not final selected results."
+results/logs/attempt1/stdout_baseline_attempt1.log,823,"Evidence of an earlier or unsuccessful attempt, not final selected results."
+results/logs/attempt1/stdout_improved_attempt1_shm_error.log,3856,"Evidence of an earlier or unsuccessful attempt, not final selected results."
+results/logs/attempt1/stdout_improved_attempt2_shm_error.log,3857,"Evidence of an earlier or unsuccessful attempt, not final selected results."
+results/logs/attempt1/stdout_improved_attempt3_32threads_killed.log,143,"Evidence of an earlier or unsuccessful attempt, not final selected results."
+results/logs/baseline.log,874,Stage log; stdout variants also contain terminal output/timings.
+results/logs/check.log,474,Stage log; stdout variants also contain terminal output/timings.
+results/logs/evaluate.log,379,Stage log; stdout variants also contain terminal output/timings.
+results/logs/improved.log,1792,Stage log; stdout variants also contain terminal output/timings.
+results/logs/robustness.log,1306,Stage log; stdout variants also contain terminal output/timings.
+results/logs/split.log,425,Stage log; stdout variants also contain terminal output/timings.
+results/logs/stdout/baseline.log,949,Stage log; stdout variants also contain terminal output/timings.
+results/logs/stdout/check.log,543,Stage log; stdout variants also contain terminal output/timings.
+results/logs/stdout/download_curl.log,13589,Stage log; stdout variants also contain terminal output/timings.
+results/logs/stdout/evaluate.log,452,Stage log; stdout variants also contain terminal output/timings.
+results/logs/stdout/improved.log,1866,Stage log; stdout variants also contain terminal output/timings.
+results/logs/stdout/robustness.log,1381,Stage log; stdout variants also contain terminal output/timings.
+results/metrics/TEST_SET_USED.json,77,"Saved validation/test metrics, history or guard; data rather than executable code."
+results/metrics/baseline_test.json,1209,"Saved validation/test metrics, history or guard; data rather than executable code."
+results/metrics/baseline_val.json,2183,"Saved validation/test metrics, history or guard; data rather than executable code."
+results/metrics/comparison_test.csv,183,"Saved validation/test metrics, history or guard; data rather than executable code."
+results/metrics/improved_history.csv,1027,"Saved validation/test metrics, history or guard; data rather than executable code."
+results/metrics/improved_test.json,1172,"Saved validation/test metrics, history or guard; data rather than executable code."
+results/metrics/improved_val.json,3130,"Saved validation/test metrics, history or guard; data rather than executable code."
+results/metrics/inference_time.json,229,"Saved validation/test metrics, history or guard; data rather than executable code."
+results/metrics/misclassified_test.csv,21168,"Saved validation/test metrics, history or guard; data rather than executable code."
+results/metrics/per_class_test.csv,829,"Saved validation/test metrics, history or guard; data rather than executable code."
+results/metrics/robustness_test.csv,753,"Saved validation/test metrics, history or guard; data rather than executable code."
+results/pytest_output.txt,1345,Saved original test output: 13 passed; not a new test run.
+results/splits/split.csv,759677,"Saved subset assignments, class counts or overlap verification."
+results/splits/split_report.json,607,"Saved subset assignments, class counts or overlap verification."
+results/splits/split_table.csv,187,"Saved subset assignments, class counts or overlap verification."
+results/timings.json,125,Recorded wall-clock stage timings of the supplied run.
+tests/conftest.py,1619,pytest fixture/test for units or end-to-end synthetic-data plumbing.
+tests/test_smoke_e2e.py,1816,pytest fixture/test for units or end-to-end synthetic-data plumbing.
+tests/test_units.py,4558,pytest fixture/test for units or end-to-end synthetic-data plumbing.

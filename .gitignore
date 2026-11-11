@@ -1,0 +1,22 @@
+# Date brute: NU se pun in repository (AIDER, CC BY 4.0 - se descarca cu data/download_aider.py)
+data/raw/
+data/AIDER/
+*.zip
+# Galerie miniaturi AIDER (generata la cerere cu `python main.py gallery`)
+results/gallery/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+flagged/
+.gradio/
+
+# Local Python environment created for the M1 reproduction
+.venv/
+
+# Added 2026-11-11 when moved into pdqRepo
+local_data/
+.obsidian/
+.DS_Store
+# Baseline models are ~31 MB each and regenerable with `python main.py baseline`; kept locally, not versioned
+*.joblib

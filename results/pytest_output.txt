@@ -1,0 +1,20 @@
+platform linux -- Python 3.11.17, pytest-9.2.0, pluggy-1.7.0 -- /opt/computersetup/.pyenv/versions/3.11.17/bin/python
+rootdir: /home/ubuntu/aia_aerial_emergency
+plugins: anyio-4.15.1
+collecting ... collected 13 items
+
+tests/test_smoke_e2e.py::test_full_pipeline_synthetic PASSED             [  7%]
+tests/test_units.py::test_manifest_columns_and_counts PASSED             [ 15%]
+tests/test_units.py::test_sha256_known_value PASSED                      [ 23%]
+tests/test_units.py::test_corrupted_detected PASSED                      [ 30%]
+tests/test_units.py::test_duplicates_exact_and_near PASSED               [ 38%]
+tests/test_units.py::test_near_duplicate_pairs_and_unionfind PASSED      [ 46%]
+tests/test_units.py::test_split_disjoint_stratified_no_cluster_leakage PASSED [ 53%]
+tests/test_units.py::test_split_reproducible PASSED                      [ 61%]
+tests/test_units.py::test_transforms_shapes_and_corruptions PASSED       [ 69%]
+tests/test_units.py::test_features_fixed_length PASSED                   [ 76%]
+tests/test_units.py::test_model_forward_shape PASSED                     [ 84%]
+tests/test_units.py::test_class_weights_balanced PASSED                  [ 92%]
+tests/test_units.py::test_metrics_values PASSED                          [100%]
+
+============================= 13 passed in 12.75s ==============================

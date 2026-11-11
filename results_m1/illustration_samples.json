@@ -1,0 +1,60 @@
+{
+  "five_scene_examples": [
+    {
+      "class": "collapsed_building",
+      "rel_path": "collapsed_building/collapsed_building_image0001.jpg",
+      "split": "train",
+      "source": "AIDER, Zenodo 3888300",
+      "original_size": [
+        281,
+        288
+      ]
+    },
+    {
+      "class": "fire",
+      "rel_path": "fire/fire_image0001.jpg",
+      "split": "train",
+      "source": "AIDER, Zenodo 3888300",
+      "original_size": [
+        332,
+        359
+      ]
+    },
+    {
+      "class": "flooded_areas",
+      "rel_path": "flooded_areas/flood_image0001.jpg",
+      "split": "train",
+      "source": "AIDER, Zenodo 3888300",
+      "original_size": [
+        700,
+        394
+      ]
+    },
+    {
+      "class": "normal",
+      "rel_path": "normal/normal_image0002.jpg",
+      "split": "train",
+      "source": "AIDER, Zenodo 3888300",
+      "original_size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "class": "traffic_incident",
+      "rel_path": "traffic_incident/traffic_incident_image0001.jpg",
+      "split": "train",
+      "source": "AIDER, Zenodo 3888300",
+      "original_size": [
+        293,
+        281
+      ]
+    }
+  ],
+  "missed_fire": {
+    "rel_path": "fire/fire_image0049.jpg",
+    "true": "fire",
+    "predicted": "normal",
+    "split": "val"
+  }
+}

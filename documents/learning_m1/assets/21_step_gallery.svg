@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="860" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">21 / pipeline.step_gallery(): what runs and why</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Turn saved errors into small images a human can inspect.</text>
+<rect x="25" y="100" width="1150" height="90" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Read / require</text>
+<text x="40" y="159" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">misclassified_test.csv from evaluate + the original images under data_root; gallery output path.</text>
+<rect x="25" y="260" width="550" height="165" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">pd.read_csv(error list); groupby model</text>
+<text x="40" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Select up to 40 error rows per model.</text>
+<text x="40" y="343" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: organise the two models separately</text>
+<path d="M575,340 L625,340" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="625" y="260" width="550" height="165" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">load_rgb(data_root / rel_path)</text>
+<text x="640" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Read the original image from disk.</text>
+<text x="640" y="343" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: CSV paths alone cannot display pixels</text>
+<path d="M900,425 L900,445" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M900,445 L300,445" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,445 L300,470" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="470" width="550" height="165" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="500" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Image.thumbnail((128,128))</text>
+<text x="40" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Preserve aspect ratio within the thumbnail limit.</text>
+<text x="40" y="553" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: keep a lightweight visual gallery</text>
+<path d="M575,550 L625,550" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="625" y="470" width="550" height="165" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="500" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Image.save(JPEG quality=80)</text>
+<text x="640" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Filename records true class and predicted class.</text>
+<text x="640" y="553" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: let you inspect and discuss individual mistakes</text>
+<path d="M600,190 L600,225" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M600,225 L300,225" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,225 L300,260" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="700" width="1150" height="105" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="40" y="730" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Write / return</text>
+<text x="40" y="759" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Small JPEGs under results/gallery/&lt;model&gt;/; function returns the gallery path.</text>
+<text x="40" y="783" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Does not run a model, compute new metrics or download missing originals.</text>
+</svg>

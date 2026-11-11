@@ -1,0 +1,9 @@
+{
+  "checks": "saved CSV/JSON consistency; no training, test evaluation or dependency installation",
+  "manifest_rows": 6433,
+  "split_rows": 6433,
+  "split_overlap": 0,
+  "validation_accuracy_recomputed": 0.7668393782383419,
+  "validation_macro_f1_recomputed": 0.6175432075881438,
+  "original_files_in_inventory": 187
+}

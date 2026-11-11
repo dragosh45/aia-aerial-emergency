@@ -1,0 +1,17 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-15.8.2-arm64-arm-64bit",
+  "cpu_count": 14,
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "sklearn": "1.9.1",
+  "skimage": "0.26.0",
+  "PIL": "12.3.0",
+  "imagehash": "4.3.2",
+  "torch": "2.15.0",
+  "torchvision": "0.29.2",
+  "matplotlib": "3.11.2",
+  "gradio": "6.31.0",
+  "cuda_available": false,
+  "torch_num_threads": 4
+}

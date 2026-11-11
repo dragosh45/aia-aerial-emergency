@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="720" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">25 / SVM intuition: labelled vectors shape a decision boundary</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Conceptual 2D sketch only: not the fitted AIDER model, and not measured predictions.</text>
+<path d="M90,565 L690,565" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M90,565 L90,135" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="300" y="610" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#102c46" text-anchor="start">Feature 1: colour summary</text>
+<text x="30" y="115" font-family="Arial, sans-serif" font-size="20" font-weight="normal" fill="#102c46" text-anchor="start">Feature 2: edge summary</text>
+<ellipse cx="380" cy="350" rx="180" ry="135" fill="#d57a18" fill-opacity="0.04" stroke="#102c46" stroke-width="3"/>
+<circle cx="310" cy="310" r="9" fill="#d57a18"/>
+<circle cx="380" cy="380" r="9" fill="#d57a18"/>
+<circle cx="450" cy="300" r="9" fill="#d57a18"/>
+<circle cx="340" cy="410" r="9" fill="#d57a18"/>
+<circle cx="470" cy="380" r="9" fill="#d57a18"/>
+<circle cx="260" cy="350" r="9" fill="#d57a18"/>
+<rect x="152" y="212" width="16" height="16" fill="#1576b8"/>
+<rect x="582" y="252" width="16" height="16" fill="#1576b8"/>
+<rect x="582" y="472" width="16" height="16" fill="#1576b8"/>
+<rect x="232" y="492" width="16" height="16" fill="#1576b8"/>
+<rect x="172" y="392" width="16" height="16" fill="#1576b8"/>
+<rect x="462" y="152" width="16" height="16" fill="#1576b8"/>
+<rect x="352" y="172" width="16" height="16" fill="#1576b8"/>
+<circle cx="260" cy="350" r="17" stroke="#008779" stroke-width="2" fill="none"/>
+<circle cx="340" cy="410" r="17" stroke="#008779" stroke-width="2" fill="none"/>
+<circle cx="360" cy="180" r="17" stroke="#008779" stroke-width="2" fill="none"/>
+<text x="720" y="155" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#102c46" text-anchor="start">Training observations</text>
+<text x="720" y="195" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">Orange dots: one class</text>
+<text x="720" y="221" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">Blue squares: another class</text>
+<text x="720" y="247" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">Coordinates are descriptor values,</text>
+<text x="720" y="273" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">not image positions.</text>
+<text x="720" y="335" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#102c46" text-anchor="start">What fitting does</text>
+<text x="720" y="375" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">Learns how to separate labels.</text>
+<text x="720" y="401" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">RBF permits nonlinear boundaries.</text>
+<text x="720" y="427" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">Some training vectors support</text>
+<text x="720" y="453" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">the learned boundary (green rings).</text>
+<text x="720" y="515" font-family="Arial, sans-serif" font-size="23" font-weight="bold" fill="#102c46" text-anchor="start">A new vector</text>
+<text x="720" y="555" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">Its side of the boundary informs</text>
+<text x="720" y="581" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">the decision. Five-class SVC</text>
+<text x="720" y="607" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">combines ten pairwise comparisons.</text>
+<text x="30" y="680" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#53677a" text-anchor="start">This sketch illustrates the idea; actual support vectors/boundaries are not extracted or plotted here.</text>
+</svg>

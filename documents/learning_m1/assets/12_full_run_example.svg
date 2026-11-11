@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1080" viewBox="0 0 1200 1080">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="1080" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">12 / Full-run example: why stages have this order</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Illustrative commands for a fresh output directory; they were NOT executed to create this guide.</text>
+<rect x="25" y="110" width="320" height="85" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="140" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">download --config ...</text>
+<text x="40" y="169" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">python main.py download</text>
+<rect x="390" y="110" width="340" height="85" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="405" y="140" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Needs</text>
+<text x="405" y="169" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">cfg URL + MD5 + download_dir</text>
+<rect x="775" y="110" width="400" height="85" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="790" y="140" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Calls -&gt; produces</text>
+<text x="790" y="169" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">download.py -&gt; AIDER.zip -&gt; class folders</text>
+<path d="M345,152 L390,152" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M730,152 L775,152" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="215" width="320" height="85" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="245" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">check --config ...</text>
+<text x="40" y="274" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">python main.py check</text>
+<rect x="390" y="215" width="340" height="85" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="405" y="245" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Needs</text>
+<text x="405" y="274" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Original images under data_root</text>
+<rect x="775" y="215" width="400" height="85" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="790" y="245" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Calls -&gt; produces</text>
+<text x="790" y="274" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">manifest.py + duplicates.py -&gt; manifest.csv</text>
+<path d="M345,257 L390,257" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M730,257 L775,257" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="320" width="320" height="85" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="350" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">split --config ...</text>
+<text x="40" y="379" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">python main.py split</text>
+<rect x="390" y="320" width="340" height="85" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="405" y="350" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Needs</text>
+<text x="405" y="379" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">manifest rows + cluster IDs</text>
+<rect x="775" y="320" width="400" height="85" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="790" y="350" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Calls -&gt; produces</text>
+<text x="790" y="379" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">split.py -&gt; split.csv + overlap report</text>
+<path d="M345,362 L390,362" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M730,362 L775,362" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="425" width="320" height="85" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="455" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">baseline --config ...</text>
+<text x="40" y="484" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">python main.py baseline</text>
+<rect x="390" y="425" width="340" height="85" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="405" y="455" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Needs</text>
+<text x="405" y="484" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#102c46" text-anchor="start">split.csv + original train/val images</text>
+<rect x="775" y="425" width="400" height="85" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="790" y="455" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Calls -&gt; produces</text>
+<text x="790" y="484" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">features.py + baseline.py -&gt; .joblib + val JSON</text>
+<path d="M345,467 L390,467" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M730,467 L775,467" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="530" width="320" height="85" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="560" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">improved --config ...</text>
+<text x="40" y="589" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">python main.py improved</text>
+<rect x="390" y="530" width="340" height="85" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="405" y="560" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Needs</text>
+<text x="405" y="589" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Same split.csv + train/val images</text>
+<rect x="775" y="530" width="400" height="85" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="790" y="560" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Calls -&gt; produces</text>
+<text x="790" y="589" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">datasets.py + cnn.py -&gt; .pt + validation history</text>
+<path d="M345,572 L390,572" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M730,572 L775,572" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="635" width="320" height="85" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="665" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">evaluate --config ...</text>
+<text x="40" y="694" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">python main.py evaluate</text>
+<rect x="390" y="635" width="340" height="85" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="405" y="665" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Needs</text>
+<text x="405" y="694" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Both chosen models + test images</text>
+<rect x="775" y="635" width="400" height="85" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="790" y="665" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Calls -&gt; produces</text>
+<text x="790" y="694" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">metrics.py -&gt; test comparison + guard file</text>
+<path d="M345,677 L390,677" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M730,677 L775,677" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="740" width="320" height="85" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="770" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">robustness --config ...</text>
+<text x="40" y="799" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">python main.py robustness</text>
+<rect x="390" y="740" width="340" height="85" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="405" y="770" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Needs</text>
+<text x="405" y="799" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Saved models + same test images</text>
+<rect x="775" y="740" width="400" height="85" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="790" y="770" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Calls -&gt; produces</text>
+<text x="790" y="799" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Perturb -&gt; predict -&gt; robustness_test.csv</text>
+<path d="M345,782 L390,782" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M730,782 L775,782" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="845" width="320" height="85" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="875" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">gallery --config ... (optional)</text>
+<text x="40" y="904" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">python main.py gallery</text>
+<rect x="390" y="845" width="340" height="85" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="405" y="875" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Needs</text>
+<text x="405" y="904" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#102c46" text-anchor="start">misclassified_test.csv + original images</text>
+<rect x="775" y="845" width="400" height="85" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="790" y="875" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Calls -&gt; produces</text>
+<text x="790" y="904" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">load_rgb() -&gt; thumbnails of errors</text>
+<path d="M345,887 L390,887" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M730,887 L775,887" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="30" y="990" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">M1 stops after baseline. all = rows 2-7. It does not download data, create a gallery or start the app.</text>
+<text x="30" y="1025" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#53677a" text-anchor="start">Logical dependency: baseline and improved both need split; improved does not require the baseline model.</text>
+</svg>

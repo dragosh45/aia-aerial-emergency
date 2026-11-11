@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1090" viewBox="0 0 1200 1090">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="1090" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">11 / main.py: complete control flow</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">One invocation reads settings, builds a list of steps, then dispatches each selected function.</text>
+<rect x="30" y="100" width="1140" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="45" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">1. Direct execution</text>
+<text x="45" y="159" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">python main.py ... -&gt; __main__ -&gt; main(argv=None)</text>
+<path d="M600,188 L600,218" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="30" y="218" width="1140" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="45" y="248" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">2. Define accepted inputs</text>
+<text x="45" y="277" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">ArgumentParser + add_argument(): step, config, data-root, force</text>
+<path d="M600,306 L600,336" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="30" y="336" width="1140" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="45" y="366" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">3. Parse supplied values</text>
+<text x="45" y="395" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">parse_args(argv) -&gt; args; argv=None means read terminal arguments</text>
+<path d="M600,424 L600,454" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="30" y="454" width="1140" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="45" y="484" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">4. Load one configuration</text>
+<text x="45" y="513" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">load_config(args.config) -&gt; YAML -&gt; resolve_paths() -&gt; cfg dict</text>
+<path d="M600,542 L600,572" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="30" y="572" width="1140" height="88" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="45" y="602" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">5. Apply override and seed</text>
+<text x="45" y="631" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">If --data-root was supplied: replace cfg.data.data_root; set_seed(cfg.seed)</text>
+<path d="M600,660 L600,700" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="30" y="710" width="550" height="120" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="45" y="740" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Single-step mode: e.g. baseline</text>
+<text x="45" y="769" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">steps = [args.step]</text>
+<text x="45" y="793" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Runs only step_baseline(cfg)</text>
+<text x="45" y="817" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Reads split.csv; does not call check or split.</text>
+<rect x="620" y="710" width="550" height="120" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="635" y="740" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">all mode: six sequential steps</text>
+<text x="635" y="769" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">steps = check, split, baseline, improved,</text>
+<text x="635" y="793" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">evaluate, robustness (download excluded)</text>
+<text x="635" y="817" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Baseline/improved share split, not trained weights.</text>
+<rect x="30" y="900" width="1140" height="120" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="45" y="930" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">6. for s in steps -&gt; STEPS[s](cfg) -&gt; return / next step</text>
+<text x="45" y="959" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">evaluate is dispatched with force=args.force; others receive cfg only.</text>
+<text x="45" y="983" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Each function writes its outputs. An uncaught error stops the command; later steps do not run.</text>
+<text x="45" y="1007" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">The Gradio app has a separate entry point: python app/app.py; it is not an all-mode step.</text>
+<path d="M300,830 L300,900" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M900,830 L900,900" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+</svg>

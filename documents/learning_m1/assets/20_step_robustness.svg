@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="860" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">20 / pipeline.step_robustness(): what runs and why</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Measure sensitivity to fixed image changes without training again.</text>
+<rect x="25" y="100" width="1150" height="90" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="130" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">Read / require</text>
+<text x="40" y="159" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Saved models + split.csv + original test images; blur radii, brightness factors, JPEG quality settings.</text>
+<rect x="25" y="260" width="550" height="165" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">_load_split(); build conditions</text>
+<text x="40" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Clean plus blur, brightness and JPEG variants.</text>
+<text x="40" y="343" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: use the same test identities per condition</text>
+<path d="M575,340 L625,340" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="625" y="260" width="550" height="165" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">transforms.corruption_fn(condition,param)</text>
+<text x="640" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Return a PIL -&gt; PIL corruption function.</text>
+<text x="640" y="343" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: simulate image degradation before</text>
+<text x="640" y="367" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">descriptors/tensors</text>
+<path d="M900,425 L900,445" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M900,445 L300,445" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,445 L300,470" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="470" width="550" height="165" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="500" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">_baseline_test_probs(); _cnn_test_probs()</text>
+<text x="40" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Apply corruption -&gt; preprocess -&gt; predict -&gt; metrics.</text>
+<text x="40" y="553" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: measure robustness of the saved models</text>
+<path d="M575,550 L625,550" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="625" y="470" width="550" height="165" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="500" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Subtract clean metric; to_csv()</text>
+<text x="640" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">acc_drop and macro_f1_drop = clean minus perturbed.</text>
+<text x="640" y="553" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">WHY: quantify change against each model baseline</text>
+<path d="M600,190 L600,225" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M600,225 L300,225" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,225 L300,260" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="700" width="1150" height="105" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="40" y="730" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">Write / return</text>
+<text x="40" y="759" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">robustness_test.csv; log; timing. No new model checkpoint or training updates.</text>
+<text x="40" y="783" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Uses test images again for fixed analysis; do not select/tune models from these test results.</text>
+</svg>

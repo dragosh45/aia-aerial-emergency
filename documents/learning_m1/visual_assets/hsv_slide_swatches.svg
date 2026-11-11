@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="145" viewBox="0 0 640 145"><rect width="640" height="145" fill="white"/>
+<text x="0" y="30" font-family="Arial" font-size="19.086" fill="#102c46">H: colour family</text>
+<rect x="255" y="5" width="31" height="34" fill="#e61717"/>
+<rect x="286" y="5" width="31" height="34" fill="#e67e17"/>
+<rect x="317" y="5" width="31" height="34" fill="#e6e617"/>
+<rect x="348" y="5" width="31" height="34" fill="#7ee617"/>
+<rect x="379" y="5" width="31" height="34" fill="#17e617"/>
+<rect x="410" y="5" width="31" height="34" fill="#17e67e"/>
+<rect x="441" y="5" width="31" height="34" fill="#17e6e6"/>
+<rect x="472" y="5" width="31" height="34" fill="#177ee6"/>
+<rect x="503" y="5" width="31" height="34" fill="#1717e6"/>
+<rect x="534" y="5" width="31" height="34" fill="#7e17e6"/>
+<rect x="565" y="5" width="31" height="34" fill="#e617e6"/>
+<rect x="596" y="5" width="31" height="34" fill="#e6177e"/>
+<text x="0" y="78" font-family="Arial" font-size="19.086" fill="#102c46">S: grey to vivid</text>
+<rect x="255" y="53" width="31" height="34" fill="#cccccc"/>
+<rect x="286" y="53" width="31" height="34" fill="#ccc2b9"/>
+<rect x="317" y="53" width="31" height="34" fill="#ccb8a7"/>
+<rect x="348" y="53" width="31" height="34" fill="#ccad94"/>
+<rect x="379" y="53" width="31" height="34" fill="#cca382"/>
+<rect x="410" y="53" width="31" height="34" fill="#cc996f"/>
+<rect x="441" y="53" width="31" height="34" fill="#cc8f5d"/>
+<rect x="472" y="53" width="31" height="34" fill="#cc854a"/>
+<rect x="503" y="53" width="31" height="34" fill="#cc7a38"/>
+<rect x="534" y="53" width="31" height="34" fill="#cc7025"/>
+<rect x="565" y="53" width="31" height="34" fill="#cc6613"/>
+<rect x="596" y="53" width="31" height="34" fill="#cc5c00"/>
+<text x="0" y="126" font-family="Arial" font-size="19.086" fill="#102c46">V: dark to bright</text>
+<rect x="255" y="101" width="31" height="34" fill="#000000"/>
+<rect x="286" y="101" width="31" height="34" fill="#170c02"/>
+<rect x="317" y="101" width="31" height="34" fill="#2e1705"/>
+<rect x="348" y="101" width="31" height="34" fill="#462307"/>
+<rect x="379" y="101" width="31" height="34" fill="#5d2f09"/>
+<rect x="410" y="101" width="31" height="34" fill="#743b0c"/>
+<rect x="441" y="101" width="31" height="34" fill="#8b460e"/>
+<rect x="472" y="101" width="31" height="34" fill="#a25210"/>
+<rect x="503" y="101" width="31" height="34" fill="#b95e13"/>
+<rect x="534" y="101" width="31" height="34" fill="#d16915"/>
+<rect x="565" y="101" width="31" height="34" fill="#e87517"/>
+<rect x="596" y="101" width="31" height="34" fill="#ff8119"/>
+</svg>

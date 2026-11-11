@@ -1,0 +1,23 @@
+
+===== STEP: improved =====
+2026-11-04 15:48:43,897 [INFO] improved: mobilenet_v3_small pretrained=True device=cpu threads=8 params=1,522,981
+2026-11-04 15:50:11,808 [INFO] improved: epoch 1: loss=0.4774 val_acc=0.8777 val_macroF1=0.8320 (87.9 s)
+2026-11-04 15:51:01,186 [INFO] improved: epoch 2: loss=0.2246 val_acc=0.9275 val_macroF1=0.8795 (49.4 s)
+2026-11-04 15:51:58,872 [INFO] improved: epoch 3: loss=0.1851 val_acc=0.9399 val_macroF1=0.8969 (57.7 s)
+2026-11-04 15:52:45,908 [INFO] improved: epoch 4: loss=0.1516 val_acc=0.9399 val_macroF1=0.8994 (47.0 s)
+2026-11-04 15:53:42,359 [INFO] improved: epoch 5: loss=0.1000 val_acc=0.9513 val_macroF1=0.9204 (56.4 s)
+2026-11-04 15:54:39,038 [INFO] improved: epoch 6: loss=0.0935 val_acc=0.9430 val_macroF1=0.9022 (56.7 s)
+2026-11-04 15:55:28,752 [INFO] improved: epoch 7: loss=0.0725 val_acc=0.9534 val_macroF1=0.9230 (49.7 s)
+2026-11-04 15:56:16,243 [INFO] improved: epoch 8: loss=0.0491 val_acc=0.9534 val_macroF1=0.9240 (47.5 s)
+2026-11-04 15:56:54,915 [INFO] improved: epoch 9: loss=0.0423 val_acc=0.9637 val_macroF1=0.9383 (38.7 s)
+2026-11-04 15:57:54,462 [INFO] improved: epoch 10: loss=0.0310 val_acc=0.9658 val_macroF1=0.9408 (59.5 s)
+2026-11-04 16:00:04,278 [INFO] improved: epoch 11: loss=0.0292 val_acc=0.9658 val_macroF1=0.9427 (129.8 s)
+2026-11-04 16:01:35,917 [INFO] improved: epoch 12: loss=0.0253 val_acc=0.9596 val_macroF1=0.9322 (91.6 s)
+2026-11-04 16:03:35,743 [INFO] improved: epoch 13: loss=0.0257 val_acc=0.9637 val_macroF1=0.9375 (119.8 s)
+2026-11-04 16:04:42,298 [INFO] improved: epoch 14: loss=0.0198 val_acc=0.9637 val_macroF1=0.9374 (66.6 s)
+2026-11-04 16:05:36,501 [INFO] improved: epoch 15: loss=0.0192 val_acc=0.9637 val_macroF1=0.9383 (54.2 s)
+2026-11-04 16:05:36,501 [INFO] improved: early stopping at epoch 15 (best val macro-F1=0.9427)
+
+real	17m0.658s
+user	108m46.528s
+sys	4m7.538s

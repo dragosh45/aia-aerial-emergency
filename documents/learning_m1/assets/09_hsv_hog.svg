@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="660" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">09 / Why the descriptor has 1796 numbers</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">A feature vector summarises the image. Its entries are not class probabilities.</text>
+<rect x="25" y="105" width="340" height="145" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="40" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">HSV: colour proportions</text>
+<text x="40" y="164" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">H: hue (colour family), 16 bins</text>
+<text x="40" y="187" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">S: saturation (colour intensity), 8</text>
+<text x="40" y="210" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">V: brightness, 8</text>
+<text x="40" y="233" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">Total = 32 values</text>
+<rect x="430" y="105" width="340" height="145" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="445" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">HOG: edge orientations</text>
+<text x="445" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">128 x 128 grayscale image</text>
+<text x="445" y="188" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">16 x 16 px/cell -&gt; 8 x 8 cells</text>
+<text x="445" y="212" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">2 x 2 cells/block -&gt; 7 x 7 blocks</text>
+<text x="445" y="236" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">9 orientation bins/cell</text>
+<rect x="835" y="105" width="340" height="145" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="850" y="135" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Concatenate descriptors</text>
+<text x="850" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">HSV: 32 numbers</text>
+<text x="850" y="188" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">HOG: 7 x 7 x 2 x 2 x 9 = 1764</text>
+<text x="850" y="212" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Final vector: 32 + 1764 = 1796</text>
+<text x="850" y="236" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Feature values -&gt; StandardScaler</text>
+<path d="M365,180 L430,180" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M770,180 L835,180" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="470" y="330" width="25" height="25" fill="#1576b8" fill-opacity="0.25" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="470" y="355" width="25" height="25" fill="#1576b8" fill-opacity="0.25" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="470" y="380" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="470" y="405" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="470" y="430" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="470" y="455" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="470" y="480" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="470" y="505" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="495" y="330" width="25" height="25" fill="#1576b8" fill-opacity="0.25" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="495" y="355" width="25" height="25" fill="#1576b8" fill-opacity="0.25" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="495" y="380" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="495" y="405" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="495" y="430" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="495" y="455" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="495" y="480" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="495" y="505" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="520" y="330" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="520" y="355" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="520" y="380" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="520" y="405" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="520" y="430" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="520" y="455" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="520" y="480" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="520" y="505" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="545" y="330" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="545" y="355" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="545" y="380" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="545" y="405" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="545" y="430" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="545" y="455" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="545" y="480" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="545" y="505" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="570" y="330" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="570" y="355" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="570" y="380" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="570" y="405" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="570" y="430" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="570" y="455" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="570" y="480" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="570" y="505" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="595" y="330" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="595" y="355" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="595" y="380" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="595" y="405" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="595" y="430" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="595" y="455" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="595" y="480" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="595" y="505" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="620" y="330" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="620" y="355" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="620" y="380" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="620" y="405" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="620" y="430" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="620" y="455" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="620" y="480" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="620" y="505" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="645" y="330" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="645" y="355" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="645" y="380" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="645" y="405" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="645" y="430" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="645" y="455" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="645" y="480" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<rect x="645" y="505" width="25" height="25" fill="#1576b8" fill-opacity="0.04" stroke="#1576b8" stroke-width="0.7"/>
+<text x="30" y="370" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">Colour loses spatial layout:</text>
+<text x="30" y="396" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">a red patch in two corners</text>
+<text x="30" y="422" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">can yield similar histograms.</text>
+<text x="30" y="448" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">HOG adds local edge patterns.</text>
+<text x="800" y="370" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">Highlighted: one 2 x 2 block.</text>
+<text x="800" y="396" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">Move one cell: blocks overlap.</text>
+<text x="800" y="422" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">7 positions along each axis.</text>
+<text x="800" y="448" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#102c46" text-anchor="start">Each block gives 4 x 9 values.</text>
+<text x="30" y="610" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#53677a" text-anchor="start">Neither HSV nor HOG learns which features identify a fire; the SVM learns the class boundaries.</text>
+</svg>

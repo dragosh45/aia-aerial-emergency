@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="335" viewBox="0 0 1200 335">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.8"/></marker></defs>
+<rect width="1200" height="335" fill="white"/>
+<rect x="15" y="30" width="340" height="180" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2"/>
+<text x="33" y="73" font-family="Arial, sans-serif" font-size="25" fill="#1576b8" font-weight="bold" text-anchor="start">1 · Start from ImageNet</text>
+<text x="33" y="122" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Pretrained visual weights</text>
+<text x="33" y="152" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">MobileNetV3-Small</text>
+<rect x="430" y="30" width="340" height="180" rx="14" fill="#d57a18" fill-opacity=".055" stroke="#d57a18" stroke-width="2"/>
+<text x="448" y="73" font-family="Arial, sans-serif" font-size="25" fill="#d57a18" font-weight="bold" text-anchor="start">2 · Adapt for AIDER</text>
+<text x="448" y="122" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Replace final 1000-class layer</text>
+<text x="448" y="152" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">with a new 5-class layer</text>
+<rect x="845" y="30" width="340" height="180" rx="14" fill="#008779" fill-opacity=".055" stroke="#008779" stroke-width="2"/>
+<text x="863" y="73" font-family="Arial, sans-serif" font-size="25" fill="#008779" font-weight="bold" text-anchor="start">3 · Fine-tune all layers</text>
+<text x="863" y="122" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Batches -&gt; loss -&gt; gradients</text>
+<text x="863" y="152" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Update weights; validate</text>
+<path d="M365,120 L418,120" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M780,120 L833,120" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="18" y="261" font-family="Arial, sans-serif" font-size="24" fill="#102c46" font-weight="bold" text-anchor="start">Keep the best validation epoch; compare selected models on the same test set afterwards.</text>
+<text x="18" y="309" font-family="Arial, sans-serif" font-size="22" fill="#53677a" font-weight="normal" text-anchor="start">Local run: one inference with the supplied CNN. AIDER CNN retraining is planned.</text>
+</svg>

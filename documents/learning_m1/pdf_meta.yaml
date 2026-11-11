@@ -1,0 +1,6 @@
+papersize: a4
+mainfont: Arial
+fontsize: 10.5pt
+margin:
+  x: 18mm
+  y: 19mm

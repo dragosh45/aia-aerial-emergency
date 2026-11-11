@@ -1,0 +1,15 @@
+
+COMMAND ['/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/.venv/bin/python', '-m', 'cProfile', '-o', '/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/results_m1/split_calls.prof', 'main.py', 'split', '--config', 'configs/config_m1.yaml']
+UTC 2026-11-08T11:01:42.191250+00:00
+
+===== STEP: split =====
+2026-11-08 13:01:48,155 [INFO] split: split table:
+split               train  val  test  total
+label                                      
+collapsed_building    358   77    76    511
+fire                  365   78    78    521
+flooded_areas         369   79    78    526
+normal               3073  659   658   4390
+traffic_incident      341   72    72    485
+total                4506  965   962   6433
+leakage check ok=True

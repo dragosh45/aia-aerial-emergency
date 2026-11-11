@@ -1,0 +1,50 @@
+{
+  "data_root": "/home/ubuntu/aider_data/AIDER",
+  "class_folders": {
+    "collapsed_building": 511,
+    "fire": 521,
+    "flooded_areas": 526,
+    "normal": 4390,
+    "traffic_incident": 485
+  },
+  "n_files": 6433,
+  "n_corrupted": 0,
+  "image_size_stats": {
+    "width": {
+      "count": 6433.0,
+      "mean": 511.7,
+      "std": 322.3,
+      "min": 123.0,
+      "25%": 370.0,
+      "50%": 400.0,
+      "75%": 640.0,
+      "max": 5184.0
+    },
+    "height": {
+      "count": 6433.0,
+      "mean": 400.8,
+      "std": 193.0,
+      "min": 152.0,
+      "25%": 350.0,
+      "50%": 360.0,
+      "75%": 410.0,
+      "max": 3456.0
+    }
+  },
+  "modes": {
+    "RGB": 6433
+  },
+  "duplicates": {
+    "n_images": 6433,
+    "n_exact_duplicate_pairs": 2,
+    "n_images_in_exact_groups": 4,
+    "n_redundant_exact_copies": 2,
+    "n_near_duplicate_pairs": 567,
+    "n_clusters_total": 6023,
+    "n_clusters_size_gt1": 217,
+    "n_images_in_clusters_size_gt1": 627,
+    "max_cluster_size": 16,
+    "n_cross_class_pairs": 2
+  },
+  "near_dup_max_hamming": 4
+}

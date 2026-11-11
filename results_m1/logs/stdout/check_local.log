@@ -1,0 +1,8 @@
+
+COMMAND ['/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/.venv/bin/python', '-m', 'cProfile', '-o', '/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/results_m1/check_calls.prof', 'main.py', 'check', '--config', 'configs/config_m1.yaml']
+UTC 2026-11-08T11:00:50.628151+00:00
+
+===== STEP: check =====
+2026-11-08 13:01:01,285 [INFO] check: manifest: 6433 files in 5 class folders
+2026-11-08 13:01:01,289 [INFO] check: corrupted/unreadable: 0
+2026-11-08 13:01:05,744 [INFO] check: duplicates: {'n_images': 6433, 'n_exact_duplicate_pairs': 2, 'n_images_in_exact_groups': 4, 'n_redundant_exact_copies': 2, 'n_near_duplicate_pairs': 567, 'n_clusters_total': 6023, 'n_clusters_size_gt1': 217, 'n_images_in_clusters_size_gt1': 627, 'max_cluster_size': 16, 'n_cross_class_pairs': 2}

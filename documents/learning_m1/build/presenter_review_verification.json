@@ -1,0 +1,61 @@
+{
+  "slides_with_all_three_sections": 19,
+  "reminder_bullets_per_slide": 3,
+  "spoken_words": 879,
+  "spoken_words_per_slide": [
+    41,
+    46,
+    48,
+    43,
+    48,
+    48,
+    43,
+    46,
+    48,
+    45,
+    47,
+    45,
+    45,
+    47,
+    44,
+    49,
+    50,
+    47,
+    49
+  ],
+  "notes_words_before": 5584,
+  "notes_words_after": 3458,
+  "notes_reduction_percent": 38.1,
+  "pdfs": {
+    "M1_SPEAKER_NOTES_EN": {
+      "pages": 9,
+      "outside_words": 0,
+      "broken_internal_links": 0,
+      "fonts": [
+        "Arial-BoldMT",
+        "Arial-ItalicMT",
+        "ArialMT"
+      ]
+    },
+    "M1_PRESENTATION_REVIEW_EN": {
+      "pages": 2,
+      "outside_words": 0,
+      "broken_internal_links": 0,
+      "fonts": [
+        "Arial-BoldMT",
+        "Arial-ItalicMT",
+        "ArialMT"
+      ]
+    },
+    "M1_PRESENTATION_EN": {
+      "pages": 19,
+      "outside_words": 0,
+      "broken_internal_links": 0,
+      "fonts": [
+        "Arial-BoldMT",
+        "ArialMT"
+      ]
+    }
+  },
+  "all_passed": true
+}

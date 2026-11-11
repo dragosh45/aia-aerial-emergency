@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="310" viewBox="0 0 1200 310">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.8"/></marker></defs>
+<rect width="1200" height="310" fill="white"/>
+<rect x="15" y="24" width="430" height="183" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2"/>
+<text x="35" y="62" font-family="Arial, sans-serif" font-size="25" fill="#1576b8" font-weight="bold" text-anchor="start">TRAIN</text>
+<text x="35" y="109" font-family="Arial, sans-serif" font-size="40" fill="#1576b8" font-weight="bold" text-anchor="start">4,506</text>
+<text x="35" y="151" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Learn scaler + classifier</text>
+<text x="35" y="186" font-family="Arial, sans-serif" font-size="19" fill="#53677a" font-weight="normal" text-anchor="start">Images stay in this subset</text>
+<rect x="480" y="24" width="320" height="183" rx="14" fill="#d57a18" fill-opacity=".055" stroke="#d57a18" stroke-width="2"/>
+<text x="500" y="62" font-family="Arial, sans-serif" font-size="25" fill="#d57a18" font-weight="bold" text-anchor="start">VALIDATION</text>
+<text x="500" y="109" font-family="Arial, sans-serif" font-size="40" fill="#d57a18" font-weight="bold" text-anchor="start">965</text>
+<text x="500" y="151" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Choose model and settings</text>
+<text x="500" y="186" font-family="Arial, sans-serif" font-size="19" fill="#53677a" font-weight="normal" text-anchor="start">Images stay in this subset</text>
+<rect x="835" y="24" width="350" height="183" rx="14" fill="#008779" fill-opacity=".055" stroke="#008779" stroke-width="2"/>
+<text x="855" y="62" font-family="Arial, sans-serif" font-size="25" fill="#008779" font-weight="bold" text-anchor="start">HELD-OUT TEST</text>
+<text x="855" y="109" font-family="Arial, sans-serif" font-size="40" fill="#008779" font-weight="bold" text-anchor="start">962</text>
+<text x="855" y="151" font-family="Arial, sans-serif" font-size="22" fill="#102c46" font-weight="normal" text-anchor="start">Final check after choices</text>
+<text x="855" y="186" font-family="Arial, sans-serif" font-size="19" fill="#53677a" font-weight="normal" text-anchor="start">Images stay in this subset</text>
+<text x="15" y="256" font-family="Arial, sans-serif" font-size="23" fill="#102c46" font-weight="bold" text-anchor="start">Duplicate clusters stay together: no path, exact-hash or cluster overlap across subsets.</text>
+<text x="15" y="295" font-family="Arial, sans-serif" font-size="22" fill="#53677a" font-weight="normal" text-anchor="start">Held-out = set aside from fitting and selection. This local run has not evaluated the 962 test images.</text>
+</svg>

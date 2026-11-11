@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="690" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">Where does the disaster classification happen?</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">Measured validation example, same fitted model as the recorded local run.</text>
+<rect x="25" y="130" width="250" height="130" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="160" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">RGB pixels</text>
+<text x="40" y="189" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Resize 128 x 128</text>
+<text x="40" y="213" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">No class prediction</text>
+<text x="40" y="237" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">yet.</text>
+<rect x="325" y="130" width="250" height="130" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="340" y="160" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">Fixed descriptors</text>
+<text x="340" y="189" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">HSV 32 + HOG 1764</text>
+<text x="340" y="213" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">One 1796-value vector.</text>
+<rect x="625" y="130" width="250" height="130" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="160" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Stored scaling</text>
+<text x="640" y="189" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Use train mean/std</text>
+<text x="640" y="213" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">No refitting on this</text>
+<text x="640" y="237" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">image.</text>
+<rect x="925" y="130" width="250" height="130" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="940" y="160" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Fitted SVM</text>
+<text x="940" y="189" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Five decision scores</text>
+<text x="940" y="213" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">argmax -&gt; fire.</text>
+<path d="M275,195 L325,195" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M575,195 L625,195" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M875,195 L925,195" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="370" width="550" height="155" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="40" y="400" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">What training learned</text>
+<text x="40" y="429" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">The scaler stores train-column statistics.</text>
+<text x="40" y="453" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">The SVM stores support vectors and coefficients</text>
+<text x="40" y="477" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">that define category boundaries in feature space.</text>
+<text x="40" y="501" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Hue and edge rules themselves were not learned.</text>
+<rect x="625" y="370" width="550" height="155" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="400" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">Recorded output for this whole image</text>
+<text x="640" y="429" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">True class: fire; predicted class: fire</text>
+<text x="640" y="453" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Normalised display score: 0.670967</text>
+<text x="640" y="477" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Selecting another pixel only explains the input.</text>
+<text x="640" y="501" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">It does not alter this image or its prediction.</text>
+<text x="25" y="625" font-family="Arial, sans-serif" font-size="19" font-weight="normal" fill="#53677a" text-anchor="start">An RBF-SVM is not a neural network. CNN Explainer visualises a different CNN, not this fitted SVM.</text>
+</svg>

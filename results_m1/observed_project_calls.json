@@ -1,0 +1,990 @@
+{
+  "check": {
+    "functions": [
+      {
+        "function": "main.py:main",
+        "calls": 1,
+        "self_seconds": 0.0007618740000000001,
+        "cumulative_seconds": 10.473996291
+      },
+      {
+        "function": "functions/pipeline.py:step_check",
+        "calls": 1,
+        "self_seconds": 0.003043833,
+        "cumulative_seconds": 10.451635000000001
+      },
+      {
+        "function": "functions/manifest.py:<lambda>",
+        "calls": 12883,
+        "self_seconds": 0.031728268000000004,
+        "cumulative_seconds": 8.770299044
+      },
+      {
+        "function": "functions/duplicates.py:find_duplicate_clusters",
+        "calls": 1,
+        "self_seconds": 0.006267882000000001,
+        "cumulative_seconds": 4.435169084
+      },
+      {
+        "function": "functions/manifest.py:build_manifest",
+        "calls": 1,
+        "self_seconds": 0.0033178210000000003,
+        "cumulative_seconds": 4.261821833
+      },
+      {
+        "function": "functions/manifest.py:sha256_file",
+        "calls": 6433,
+        "self_seconds": 0.034614967,
+        "cumulative_seconds": 4.169664877000001
+      },
+      {
+        "function": "functions/manifest.py:_row",
+        "calls": 6433,
+        "self_seconds": 0.17911279500000002,
+        "cumulative_seconds": 4.153757000000001
+      },
+      {
+        "function": "functions/duplicates.py:compute_phashes",
+        "calls": 1,
+        "self_seconds": 9.917e-06,
+        "cumulative_seconds": 3.428792833
+      },
+      {
+        "function": "functions/duplicates.py:<lambda>",
+        "calls": 6433,
+        "self_seconds": 0.172102737,
+        "cumulative_seconds": 3.4255340420000002
+      },
+      {
+        "function": "functions/duplicates.py:phash_of",
+        "calls": 6433,
+        "self_seconds": 0.050284895,
+        "cumulative_seconds": 3.425517666
+      },
+      {
+        "function": "functions/utils.py:environment_info",
+        "calls": 1,
+        "self_seconds": 4.6457000000000006e-05,
+        "cumulative_seconds": 1.704554208
+      },
+      {
+        "function": "functions/baseline.py:<module>",
+        "calls": 1,
+        "self_seconds": 9.248e-06,
+        "cumulative_seconds": 1.395603708
+      },
+      {
+        "function": "functions/duplicates.py:near_duplicate_pairs",
+        "calls": 1,
+        "self_seconds": 0.843501657,
+        "cumulative_seconds": 0.9255445000000001
+      },
+      {
+        "function": "functions/metrics.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.2001e-05,
+        "cumulative_seconds": 0.403166542
+      },
+      {
+        "function": "functions/pipeline.py:_logger",
+        "calls": 1,
+        "self_seconds": 6.834e-06,
+        "cumulative_seconds": 0.0197705
+      },
+      {
+        "function": "functions/utils.py:get_logger",
+        "calls": 1,
+        "self_seconds": 1.2458e-05,
+        "cumulative_seconds": 0.0197235
+      },
+      {
+        "function": "functions/utils.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.8375000000000003e-05,
+        "cumulative_seconds": 0.01844675
+      },
+      {
+        "function": "functions/utils.py:load_config",
+        "calls": 1,
+        "self_seconds": 4.25e-06,
+        "cumulative_seconds": 0.013936791
+      },
+      {
+        "function": "functions/features.py:<module>",
+        "calls": 1,
+        "self_seconds": 5.4570000000000004e-06,
+        "cumulative_seconds": 0.01095425
+      },
+      {
+        "function": "functions/manifest.py:find_class_dirs",
+        "calls": 1,
+        "self_seconds": 2.6249000000000002e-05,
+        "cumulative_seconds": 0.008451667000000001
+      },
+      {
+        "function": "functions/manifest.py:<genexpr>",
+        "calls": 10,
+        "self_seconds": 9.711e-06,
+        "cumulative_seconds": 0.008035460000000001
+      },
+      {
+        "function": "functions/utils.py:set_seed",
+        "calls": 2,
+        "self_seconds": 4.2958000000000004e-05,
+        "cumulative_seconds": 0.007558584
+      },
+      {
+        "function": "functions/duplicates.py:_hex_to_bits",
+        "calls": 1,
+        "self_seconds": 0.0009170490000000001,
+        "cumulative_seconds": 0.002877834
+      },
+      {
+        "function": "functions/duplicates.py:duplicate_summary",
+        "calls": 1,
+        "self_seconds": 2.7581000000000002e-05,
+        "cumulative_seconds": 0.001730792
+      },
+      {
+        "function": "functions/utils.py:save_json",
+        "calls": 3,
+        "self_seconds": 3.2335e-05,
+        "cumulative_seconds": 0.0015611260000000001
+      },
+      {
+        "function": "functions/duplicates.py:<module>",
+        "calls": 1,
+        "self_seconds": 6.793e-06,
+        "cumulative_seconds": 0.0008900000000000001
+      },
+      {
+        "function": "functions/datasets.py:<module>",
+        "calls": 1,
+        "self_seconds": 8.084000000000001e-06,
+        "cumulative_seconds": 0.000472209
+      },
+      {
+        "function": "functions/pipeline.py:_timing",
+        "calls": 1,
+        "self_seconds": 2.0334000000000002e-05,
+        "cumulative_seconds": 0.00045108400000000003
+      },
+      {
+        "function": "functions/duplicates.py:union",
+        "calls": 569,
+        "self_seconds": 0.00022085300000000002,
+        "cumulative_seconds": 0.000419766
+      },
+      {
+        "function": "functions/duplicates.py:find",
+        "calls": 7571,
+        "self_seconds": 0.000351643,
+        "cumulative_seconds": 0.000351643
+      },
+      {
+        "function": "functions/utils.py:resolve_paths",
+        "calls": 1,
+        "self_seconds": 9.667e-06,
+        "cumulative_seconds": 0.000190416
+      },
+      {
+        "function": "functions/pipeline.py:_p",
+        "calls": 3,
+        "self_seconds": 1.4832000000000001e-05,
+        "cumulative_seconds": 0.00010783300000000001
+      },
+      {
+        "function": "functions/duplicates.py:__init__",
+        "calls": 1,
+        "self_seconds": 3.3708e-05,
+        "cumulative_seconds": 3.3708e-05
+      },
+      {
+        "function": "functions/manifest.py:check_image",
+        "calls": 6433,
+        "self_seconds": 0.12900988900000002,
+        "cumulative_seconds": 3.3542000000000005e-05
+      },
+      {
+        "function": "functions/manifest.py:<module>",
+        "calls": 1,
+        "self_seconds": 6.583e-06,
+        "cumulative_seconds": 8.000000000000001e-06
+      },
+      {
+        "function": "functions/split.py:<module>",
+        "calls": 1,
+        "self_seconds": 7.041000000000001e-06,
+        "cumulative_seconds": 7.041000000000001e-06
+      },
+      {
+        "function": "functions/download.py:<module>",
+        "calls": 1,
+        "self_seconds": 5.375e-06,
+        "cumulative_seconds": 5.375e-06
+      },
+      {
+        "function": "functions/transforms.py:<module>",
+        "calls": 1,
+        "self_seconds": 2.832e-06,
+        "cumulative_seconds": 4.791e-06
+      },
+      {
+        "function": "functions/manifest.py:<genexpr>",
+        "calls": 5,
+        "self_seconds": 1.416e-06,
+        "cumulative_seconds": 1.8760000000000001e-06
+      },
+      {
+        "function": "functions/manifest.py:<genexpr>",
+        "calls": 5,
+        "self_seconds": 1.2080000000000001e-06,
+        "cumulative_seconds": 1.666e-06
+      },
+      {
+        "function": "functions/utils.py:<genexpr>",
+        "calls": 2,
+        "self_seconds": 6.25e-07,
+        "cumulative_seconds": 8.750000000000001e-07
+      },
+      {
+        "function": "functions/datasets.py:AerialDataset",
+        "calls": 1,
+        "self_seconds": 7.08e-07,
+        "cumulative_seconds": 7.08e-07
+      },
+      {
+        "function": "functions/duplicates.py:UnionFind",
+        "calls": 1,
+        "self_seconds": 5.000000000000001e-07,
+        "cumulative_seconds": 5.000000000000001e-07
+      },
+      {
+        "function": "functions/baseline.py:SoftmaxSVC",
+        "calls": 1,
+        "self_seconds": 3.34e-07,
+        "cumulative_seconds": 3.34e-07
+      },
+      {
+        "function": "functions/__init__.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.2500000000000002e-07,
+        "cumulative_seconds": 1.2500000000000002e-07
+      },
+      {
+        "function": "functions/utils.py:<genexpr>",
+        "calls": 1,
+        "self_seconds": 1.2500000000000002e-07,
+        "cumulative_seconds": 1.2500000000000002e-07
+      }
+    ],
+    "edges": [
+      {
+        "caller": "functions/pipeline.py:_timing",
+        "callee": "functions/pipeline.py:_p",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:_logger",
+        "callee": "functions/pipeline.py:_p",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_check",
+        "callee": "functions/pipeline.py:_p",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_check",
+        "callee": "functions/pipeline.py:_timing",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_check",
+        "callee": "functions/pipeline.py:_logger",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_check",
+        "callee": "functions/duplicates.py:find_duplicate_clusters",
+        "count": 1
+      },
+      {
+        "caller": "main.py:main",
+        "callee": "functions/pipeline.py:step_check",
+        "count": 1
+      },
+      {
+        "caller": "functions/duplicates.py:find_duplicate_clusters",
+        "callee": "functions/duplicates.py:near_duplicate_pairs",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_check",
+        "callee": "functions/duplicates.py:duplicate_summary",
+        "count": 1
+      },
+      {
+        "caller": "functions/manifest.py:build_manifest",
+        "callee": "functions/manifest.py:find_class_dirs",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_check",
+        "callee": "functions/manifest.py:build_manifest",
+        "count": 1
+      },
+      {
+        "caller": "functions/manifest.py:_row",
+        "callee": "functions/manifest.py:check_image",
+        "count": 0
+      },
+      {
+        "caller": "functions/duplicates.py:find_duplicate_clusters",
+        "callee": "functions/duplicates.py:union",
+        "count": 569
+      },
+      {
+        "caller": "functions/duplicates.py:find_duplicate_clusters",
+        "callee": "functions/duplicates.py:compute_phashes",
+        "count": 1
+      },
+      {
+        "caller": "functions/duplicates.py:find_duplicate_clusters",
+        "callee": "functions/duplicates.py:find",
+        "count": 6433
+      },
+      {
+        "caller": "functions/duplicates.py:union",
+        "callee": "functions/duplicates.py:find",
+        "count": 1138
+      },
+      {
+        "caller": "functions/duplicates.py:<lambda>",
+        "callee": "functions/duplicates.py:phash_of",
+        "count": 0
+      },
+      {
+        "caller": "functions/duplicates.py:near_duplicate_pairs",
+        "callee": "functions/duplicates.py:_hex_to_bits",
+        "count": 1
+      },
+      {
+        "caller": "functions/duplicates.py:find_duplicate_clusters",
+        "callee": "functions/duplicates.py:__init__",
+        "count": 1
+      },
+      {
+        "caller": "functions/manifest.py:check_image",
+        "callee": "functions/manifest.py:sha256_file",
+        "count": 7
+      },
+      {
+        "caller": "functions/manifest.py:_row",
+        "callee": "functions/manifest.py:sha256_file",
+        "count": 0
+      },
+      {
+        "caller": "functions/manifest.py:sha256_file",
+        "callee": "functions/manifest.py:sha256_file",
+        "count": 4
+      },
+      {
+        "caller": "functions/manifest.py:<lambda>",
+        "callee": "functions/manifest.py:sha256_file",
+        "count": 3
+      },
+      {
+        "caller": "functions/manifest.py:find_class_dirs",
+        "callee": "functions/manifest.py:<genexpr>",
+        "count": 5
+      },
+      {
+        "caller": "functions/manifest.py:check_image",
+        "callee": "functions/manifest.py:<lambda>",
+        "count": 1
+      },
+      {
+        "caller": "functions/manifest.py:_row",
+        "callee": "functions/manifest.py:<lambda>",
+        "count": 1
+      },
+      {
+        "caller": "functions/manifest.py:sha256_file",
+        "callee": "functions/manifest.py:<lambda>",
+        "count": 0
+      },
+      {
+        "caller": "functions/manifest.py:<lambda>",
+        "callee": "functions/manifest.py:<lambda>",
+        "count": 4
+      },
+      {
+        "caller": "functions/manifest.py:find_class_dirs",
+        "callee": "functions/manifest.py:<genexpr>",
+        "count": 5
+      },
+      {
+        "caller": "functions/manifest.py:build_manifest",
+        "callee": "functions/manifest.py:<genexpr>",
+        "count": 5
+      },
+      {
+        "caller": "functions/pipeline.py:_logger",
+        "callee": "functions/utils.py:get_logger",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_check",
+        "callee": "functions/utils.py:environment_info",
+        "count": 1
+      },
+      {
+        "caller": "functions/utils.py:load_config",
+        "callee": "functions/utils.py:resolve_paths",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:_timing",
+        "callee": "functions/utils.py:save_json",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_check",
+        "callee": "functions/utils.py:save_json",
+        "count": 2
+      },
+      {
+        "caller": "functions/pipeline.py:step_check",
+        "callee": "functions/utils.py:set_seed",
+        "count": 1
+      },
+      {
+        "caller": "main.py:main",
+        "callee": "functions/utils.py:set_seed",
+        "count": 1
+      },
+      {
+        "caller": "main.py:main",
+        "callee": "functions/utils.py:load_config",
+        "count": 1
+      }
+    ],
+    "scope": "Parent process only: worker-process/image thread calls may not appear. Timing includes profiling overhead."
+  },
+  "split": {
+    "functions": [
+      {
+        "function": "functions/baseline.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.0042000000000001e-05,
+        "cumulative_seconds": 1.221526292
+      },
+      {
+        "function": "functions/split.py:grouped_stratified_split",
+        "calls": 1,
+        "self_seconds": 0.001174506,
+        "cumulative_seconds": 1.1888741250000001
+      },
+      {
+        "function": "functions/split.py:<lambda>",
+        "calls": 6023,
+        "self_seconds": 0.009250902,
+        "cumulative_seconds": 1.0987902820000002
+      },
+      {
+        "function": "functions/metrics.py:<module>",
+        "calls": 1,
+        "self_seconds": 9.542000000000001e-06,
+        "cumulative_seconds": 0.37995483300000005
+      },
+      {
+        "function": "functions/utils.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.5166e-05,
+        "cumulative_seconds": 0.017849708000000002
+      },
+      {
+        "function": "functions/split.py:split_table",
+        "calls": 1,
+        "self_seconds": 3.5831e-05,
+        "cumulative_seconds": 0.013941375
+      },
+      {
+        "function": "functions/features.py:<module>",
+        "calls": 1,
+        "self_seconds": 6.081000000000001e-06,
+        "cumulative_seconds": 0.010214666
+      },
+      {
+        "function": "functions/split.py:check_no_leakage",
+        "calls": 1,
+        "self_seconds": 0.001307676,
+        "cumulative_seconds": 0.007712041
+      },
+      {
+        "function": "functions/utils.py:set_seed",
+        "calls": 1,
+        "self_seconds": 3.1374e-05,
+        "cumulative_seconds": 0.005829666000000001
+      },
+      {
+        "function": "functions/utils.py:load_config",
+        "calls": 1,
+        "self_seconds": 3.917e-06,
+        "cumulative_seconds": 0.005190500000000001
+      },
+      {
+        "function": "functions/utils.py:save_json",
+        "calls": 1,
+        "self_seconds": 1.2833e-05,
+        "cumulative_seconds": 0.001606
+      },
+      {
+        "function": "functions/duplicates.py:<module>",
+        "calls": 1,
+        "self_seconds": 4.7080000000000005e-06,
+        "cumulative_seconds": 0.0007332910000000001
+      },
+      {
+        "function": "functions/pipeline.py:_logger",
+        "calls": 1,
+        "self_seconds": 3.751e-06,
+        "cumulative_seconds": 0.000492042
+      },
+      {
+        "function": "functions/utils.py:get_logger",
+        "calls": 1,
+        "self_seconds": 1.1666000000000001e-05,
+        "cumulative_seconds": 0.000446166
+      },
+      {
+        "function": "functions/datasets.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.0043e-05,
+        "cumulative_seconds": 0.00044208400000000003
+      },
+      {
+        "function": "functions/utils.py:resolve_paths",
+        "calls": 1,
+        "self_seconds": 8.543000000000001e-06,
+        "cumulative_seconds": 0.00016512500000000002
+      },
+      {
+        "function": "functions/pipeline.py:_p",
+        "calls": 2,
+        "self_seconds": 7.832e-06,
+        "cumulative_seconds": 6.900000000000001e-05
+      },
+      {
+        "function": "functions/download.py:<module>",
+        "calls": 1,
+        "self_seconds": 5.208e-06,
+        "cumulative_seconds": 5.208e-06
+      },
+      {
+        "function": "functions/transforms.py:<module>",
+        "calls": 1,
+        "self_seconds": 2.708e-06,
+        "cumulative_seconds": 4.7080000000000005e-06
+      },
+      {
+        "function": "functions/manifest.py:<module>",
+        "calls": 1,
+        "self_seconds": 2.876e-06,
+        "cumulative_seconds": 3.9590000000000006e-06
+      },
+      {
+        "function": "functions/split.py:<genexpr>",
+        "calls": 10,
+        "self_seconds": 2.8730000000000003e-06,
+        "cumulative_seconds": 3.458e-06
+      },
+      {
+        "function": "functions/split.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.25e-06,
+        "cumulative_seconds": 1.25e-06
+      },
+      {
+        "function": "functions/utils.py:<genexpr>",
+        "calls": 2,
+        "self_seconds": 6.26e-07,
+        "cumulative_seconds": 9.59e-07
+      },
+      {
+        "function": "functions/datasets.py:AerialDataset",
+        "calls": 1,
+        "self_seconds": 5.830000000000001e-07,
+        "cumulative_seconds": 5.830000000000001e-07
+      },
+      {
+        "function": "functions/baseline.py:SoftmaxSVC",
+        "calls": 1,
+        "self_seconds": 5.420000000000001e-07,
+        "cumulative_seconds": 5.420000000000001e-07
+      },
+      {
+        "function": "functions/duplicates.py:UnionFind",
+        "calls": 1,
+        "self_seconds": 5.41e-07,
+        "cumulative_seconds": 5.41e-07
+      },
+      {
+        "function": "functions/utils.py:<genexpr>",
+        "calls": 1,
+        "self_seconds": 1.67e-07,
+        "cumulative_seconds": 1.67e-07
+      },
+      {
+        "function": "functions/__init__.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.2500000000000002e-07,
+        "cumulative_seconds": 1.2500000000000002e-07
+      }
+    ],
+    "edges": [
+      {
+        "caller": "functions/pipeline.py:_logger",
+        "callee": "functions/pipeline.py:_p",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:_logger",
+        "callee": "functions/utils.py:get_logger",
+        "count": 1
+      },
+      {
+        "caller": "functions/utils.py:load_config",
+        "callee": "functions/utils.py:resolve_paths",
+        "count": 1
+      }
+    ],
+    "scope": "Parent process only: worker-process/image thread calls may not appear. Timing includes profiling overhead."
+  },
+  "baseline": {
+    "functions": [
+      {
+        "function": "main.py:<module>",
+        "calls": 1,
+        "self_seconds": 3.5334000000000004e-05,
+        "cumulative_seconds": 33.909810542
+      },
+      {
+        "function": "main.py:main",
+        "calls": 2,
+        "self_seconds": 0.0018062500000000001,
+        "cumulative_seconds": 33.872878917
+      },
+      {
+        "function": "functions/pipeline.py:step_baseline",
+        "calls": 2,
+        "self_seconds": 0.002747839,
+        "cumulative_seconds": 33.868502166
+      },
+      {
+        "function": "functions/baseline.py:select_and_train",
+        "calls": 1,
+        "self_seconds": 0.001180793,
+        "cumulative_seconds": 22.901014834
+      },
+      {
+        "function": "functions/baseline.py:predict",
+        "calls": 3,
+        "self_seconds": 2.8459000000000003e-05,
+        "cumulative_seconds": 8.607307083
+      },
+      {
+        "function": "functions/features.py:extract_many",
+        "calls": 3,
+        "self_seconds": 0.0027921960000000003,
+        "cumulative_seconds": 6.8375850830000005
+      },
+      {
+        "function": "functions/baseline.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.1834e-05,
+        "cumulative_seconds": 1.3102026660000001
+      },
+      {
+        "function": "functions/baseline.py:save_baseline",
+        "calls": 1,
+        "self_seconds": 1.3376e-05,
+        "cumulative_seconds": 1.164967209
+      },
+      {
+        "function": "functions/metrics.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.2208e-05,
+        "cumulative_seconds": 0.39110654100000003
+      },
+      {
+        "function": "functions/pipeline.py:_paths",
+        "calls": 2,
+        "self_seconds": 0.002337982,
+        "cumulative_seconds": 0.046569292000000005
+      },
+      {
+        "function": "functions/utils.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.4501e-05,
+        "cumulative_seconds": 0.018277209000000003
+      },
+      {
+        "function": "functions/features.py:<genexpr>",
+        "calls": 5473,
+        "self_seconds": 0.0017563180000000002,
+        "cumulative_seconds": 0.014870320000000001
+      },
+      {
+        "function": "functions/features.py:<module>",
+        "calls": 1,
+        "self_seconds": 8.334e-06,
+        "cumulative_seconds": 0.010757375000000001
+      },
+      {
+        "function": "functions/utils.py:set_seed",
+        "calls": 2,
+        "self_seconds": 3.5792000000000006e-05,
+        "cumulative_seconds": 0.006199083
+      },
+      {
+        "function": "functions/pipeline.py:_load_split",
+        "calls": 1,
+        "self_seconds": 1.3293000000000001e-05,
+        "cumulative_seconds": 0.005776917
+      },
+      {
+        "function": "functions/metrics.py:compute_metrics",
+        "calls": 1,
+        "self_seconds": 1.4915e-05,
+        "cumulative_seconds": 0.005195458
+      },
+      {
+        "function": "functions/utils.py:load_config",
+        "calls": 1,
+        "self_seconds": 3.75e-06,
+        "cumulative_seconds": 0.004896584000000001
+      },
+      {
+        "function": "functions/utils.py:save_json",
+        "calls": 2,
+        "self_seconds": 2.2625e-05,
+        "cumulative_seconds": 0.001713583
+      },
+      {
+        "function": "functions/duplicates.py:<module>",
+        "calls": 1,
+        "self_seconds": 4.624e-06,
+        "cumulative_seconds": 0.000859625
+      },
+      {
+        "function": "functions/pipeline.py:_timing",
+        "calls": 1,
+        "self_seconds": 8.207000000000001e-06,
+        "cumulative_seconds": 0.000725458
+      },
+      {
+        "function": "functions/datasets.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.0500000000000001e-05,
+        "cumulative_seconds": 0.000627583
+      },
+      {
+        "function": "functions/pipeline.py:_logger",
+        "calls": 1,
+        "self_seconds": 3.7070000000000003e-06,
+        "cumulative_seconds": 0.000478041
+      },
+      {
+        "function": "functions/utils.py:load_json",
+        "calls": 1,
+        "self_seconds": 4.958000000000001e-06,
+        "cumulative_seconds": 0.00047650000000000004
+      },
+      {
+        "function": "functions/utils.py:get_logger",
+        "calls": 1,
+        "self_seconds": 1.2043000000000001e-05,
+        "cumulative_seconds": 0.00043804200000000003
+      },
+      {
+        "function": "functions/utils.py:resolve_paths",
+        "calls": 1,
+        "self_seconds": 8.873000000000001e-06,
+        "cumulative_seconds": 0.000161833
+      },
+      {
+        "function": "functions/pipeline.py:_p",
+        "calls": 4,
+        "self_seconds": 1.4880000000000002e-05,
+        "cumulative_seconds": 0.00012846
+      },
+      {
+        "function": "functions/baseline.py:make_classifier",
+        "calls": 5,
+        "self_seconds": 7.4876e-05,
+        "cumulative_seconds": 0.00010575100000000001
+      },
+      {
+        "function": "functions/manifest.py:<module>",
+        "calls": 1,
+        "self_seconds": 4.457000000000001e-06,
+        "cumulative_seconds": 6.041e-06
+      },
+      {
+        "function": "functions/transforms.py:<module>",
+        "calls": 1,
+        "self_seconds": 2.9580000000000003e-06,
+        "cumulative_seconds": 5.083e-06
+      },
+      {
+        "function": "functions/download.py:<module>",
+        "calls": 1,
+        "self_seconds": 3.7920000000000003e-06,
+        "cumulative_seconds": 3.7920000000000003e-06
+      },
+      {
+        "function": "functions/split.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.292e-06,
+        "cumulative_seconds": 1.292e-06
+      },
+      {
+        "function": "functions/utils.py:<genexpr>",
+        "calls": 2,
+        "self_seconds": 6.67e-07,
+        "cumulative_seconds": 9.58e-07
+      },
+      {
+        "function": "functions/features.py:feature_params",
+        "calls": 1,
+        "self_seconds": 7.92e-07,
+        "cumulative_seconds": 7.92e-07
+      },
+      {
+        "function": "functions/datasets.py:AerialDataset",
+        "calls": 1,
+        "self_seconds": 5.830000000000001e-07,
+        "cumulative_seconds": 5.830000000000001e-07
+      },
+      {
+        "function": "functions/baseline.py:SoftmaxSVC",
+        "calls": 1,
+        "self_seconds": 5.420000000000001e-07,
+        "cumulative_seconds": 5.420000000000001e-07
+      },
+      {
+        "function": "functions/duplicates.py:UnionFind",
+        "calls": 1,
+        "self_seconds": 3.75e-07,
+        "cumulative_seconds": 3.75e-07
+      },
+      {
+        "function": "functions/__init__.py:<module>",
+        "calls": 1,
+        "self_seconds": 1.2500000000000002e-07,
+        "cumulative_seconds": 1.2500000000000002e-07
+      },
+      {
+        "function": "functions/utils.py:<genexpr>",
+        "calls": 1,
+        "self_seconds": 1.2500000000000002e-07,
+        "cumulative_seconds": 1.2500000000000002e-07
+      }
+    ],
+    "edges": [
+      {
+        "caller": "functions/pipeline.py:step_baseline",
+        "callee": "functions/pipeline.py:_paths",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:_load_split",
+        "callee": "functions/pipeline.py:_p",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:_timing",
+        "callee": "functions/pipeline.py:_p",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:_logger",
+        "callee": "functions/pipeline.py:_p",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_baseline",
+        "callee": "functions/pipeline.py:_p",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_baseline",
+        "callee": "functions/pipeline.py:_load_split",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_baseline",
+        "callee": "functions/pipeline.py:_logger",
+        "count": 1
+      },
+      {
+        "caller": "main.py:main",
+        "callee": "functions/pipeline.py:step_baseline",
+        "count": 1
+      },
+      {
+        "caller": "functions/baseline.py:select_and_train",
+        "callee": "functions/baseline.py:make_classifier",
+        "count": 5
+      },
+      {
+        "caller": "functions/pipeline.py:step_baseline",
+        "callee": "functions/features.py:extract_many",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_baseline",
+        "callee": "functions/features.py:feature_params",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:_logger",
+        "callee": "functions/utils.py:get_logger",
+        "count": 1
+      },
+      {
+        "caller": "functions/utils.py:load_config",
+        "callee": "functions/utils.py:resolve_paths",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:_timing",
+        "callee": "functions/utils.py:save_json",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:_timing",
+        "callee": "functions/utils.py:load_json",
+        "count": 1
+      },
+      {
+        "caller": "main.py:main",
+        "callee": "functions/utils.py:set_seed",
+        "count": 1
+      },
+      {
+        "caller": "functions/pipeline.py:step_baseline",
+        "callee": "functions/utils.py:set_seed",
+        "count": 1
+      },
+      {
+        "caller": "main.py:main",
+        "callee": "functions/utils.py:load_config",
+        "count": 1
+      }
+    ],
+    "scope": "Parent process only: worker-process/image thread calls may not appear. Timing includes profiling overhead."
+  }
+}

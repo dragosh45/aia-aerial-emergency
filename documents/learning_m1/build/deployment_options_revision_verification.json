@@ -1,0 +1,35 @@
+{
+  "slide_count": 20,
+  "script_words": 915,
+  "timing_seconds": 600,
+  "matched_titles_and_timings": true,
+  "updated_slides": [
+    2,
+    20
+  ],
+  "updated_note_sections": [
+    1,
+    2,
+    20
+  ],
+  "scope": "Future integration explanation; no training, inference or deployment.",
+  "pdfs": {
+    "M1_PRESENTATION_EN": {
+      "pages": 20,
+      "outside_words": 0,
+      "fonts": [
+        "JRJRXM+ArialMT",
+        "QVFYVD+Arial-BoldMT"
+      ]
+    },
+    "M1_SPEAKER_NOTES_EN": {
+      "pages": 10,
+      "outside_words": 0,
+      "fonts": [
+        "FVFAKO+Arial-ItalicMT",
+        "LOWZWE+Arial-BoldMT",
+        "LPYFVX+ArialMT"
+      ]
+    }
+  }
+}

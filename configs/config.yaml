@@ -1,0 +1,64 @@
+# Configuratie proiect AIA - clasificare situatii de urgenta din imagini aeriene (AIDER)
+# Toate caile relative sunt fata de radacina proiectului.
+
+seed: 42
+
+data:
+  # Folderul care contine subfolderele de clase (dupa dezarhivarea AIDER.zip).
+  # Datele NU se pastreaza in repository.
+  data_root: /home/ubuntu/aider_data/AIDER
+  download_dir: /home/ubuntu/aider_data
+  url: "https://zenodo.org/records/3888300/files/AIDER.zip?download=1"
+  md5: 1ad4eb02ed156e8dfa19986ff382e58b
+  image_extensions: [".jpg", ".jpeg", ".png", ".bmp"]
+
+paths:
+  results_dir: results
+  models_dir: models
+  gallery_dir: results/gallery   # ignorat de git (contine miniaturi AIDER)
+
+duplicates:
+  phash_hash_size: 8          # pHash pe 64 biti
+  near_dup_max_hamming: 4     # distanta Hamming <= prag => aproape-duplicat
+
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+baseline:
+  image_size: 128             # redimensionare pentru HOG
+  hsv_bins: [16, 8, 8]        # histograme H, S, V (separat)
+  hog_orientations: 9
+  hog_pixels_per_cell: 16
+  hog_cells_per_block: 2
+  n_jobs: 8                   # vezi nota torch_threads
+  # grila mica; alegerea se face DOAR pe validare (macro-F1)
+  candidates:
+    - {model: logreg, C: 0.01}
+    - {model: logreg, C: 0.1}
+    - {model: logreg, C: 1.0}
+    - {model: svm_rbf, C: 1.0}
+    - {model: svm_rbf, C: 10.0}
+
+improved:
+  architecture: mobilenet_v3_small   # sau efficientnet_b0
+  pretrained: true                   # ponderi ImageNet din torchvision
+  image_size: 224
+  batch_size: 32
+  epochs: 15
+  patience: 4                        # early stopping pe macro-F1 validare
+  lr: 0.0005
+  weight_decay: 0.0001
+  num_workers: 0                     # 0 = incarcare in procesul principal (imagini pastrate in RAM)
+  torch_threads: 8                   # cgroup-ul VM-ului limiteaza la 8 CPU efective (cpu.max), desi nproc=32
+  device: auto                       # auto | cpu | cuda
+
+evaluation:
+  timing_images: 200                 # nr. imagini pentru masurarea timpului de inferenta
+  batch_size: 64
+
+robustness:
+  gaussian_blur_radius: [1.5, 3.0]
+  brightness_factor: [0.5, 1.5]
+  jpeg_quality: [30, 10]

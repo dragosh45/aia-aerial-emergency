@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.8" /></marker></defs>
+<rect width="1200" height="360" fill="white" />
+<rect x="15" y="42" width="255" height="127" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2" />
+<text x="35" y="80" font-family="Arial" font-size="24.65753425" fill="#1576b8" font-weight="bold" text-anchor="start">Training data</text>
+<text x="35" y="121" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">X: [4506,1796]</text>
+<text x="35" y="154" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">y: 4506 scene labels</text>
+<path d="M282,106 L332,106" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="345" y="26" width="475" height="160" rx="14" fill="#008779" fill-opacity=".055" stroke="#008779" stroke-width="2" />
+<text x="365" y="64" font-family="Arial" font-size="24.65753425" fill="#008779" font-weight="bold" text-anchor="start">Fresh scaler + classifier</text>
+<text x="365" y="104" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">fit: learn train-column means / stds</text>
+<text x="365" y="142" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">fit: learn boundaries from features + labels</text>
+<text x="365" y="175" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Three logistic settings; two RBF-SVM settings</text>
+<path d="M831,106 L877,106" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="890" y="42" width="295" height="127" rx="14" fill="#d57a18" fill-opacity=".055" stroke="#d57a18" stroke-width="2" />
+<text x="910" y="80" font-family="Arial" font-size="24.65753425" fill="#d57a18" font-weight="bold" text-anchor="start">Validation data</text>
+<text x="910" y="121" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Predict 965 images</text>
+<text x="910" y="154" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Compare with true labels</text>
+<path d="M1037,182 L1037,218" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="345" y="231" width="840" height="103" rx="14" fill="#008779" fill-opacity=".055" stroke="#008779" stroke-width="2" />
+<text x="365" y="270" font-family="Arial" font-size="24.65753425" fill="#008779" font-weight="bold" text-anchor="start">Five validation macro-F1 scores → keep the best fitted pipeline</text>
+<text x="365" y="310" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Selected: RBF-SVM C=1. Test images never enter this selection loop.</text>
+<text x="20" y="276" font-family="Arial" font-size="24.65753425" fill="#102c46" font-weight="bold" text-anchor="start">Fixed HSV/HOG</text>
+<text x="20" y="310" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">No descriptor learning</text>
+</svg>

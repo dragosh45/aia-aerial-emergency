@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="455" viewBox="0 0 1200 455">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.8" /></marker></defs>
+<rect width="1200" height="470" fill="white" />
+<rect x="12" y="22" width="200" height="91" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2" />
+<text x="28" y="57" font-family="Arial" font-size="24.65753425" fill="#1576b8" font-weight="bold" text-anchor="start">1 · Acquire</text>
+<text x="28" y="91" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">AIDER archive</text>
+<rect x="255" y="22" width="245" height="91" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2" />
+<text x="271" y="57" font-family="Arial" font-size="24.65753425" fill="#1576b8" font-weight="bold" text-anchor="start">2 · Check</text>
+<text x="271" y="91" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Readable + duplicates</text>
+<rect x="545" y="22" width="300" height="91" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2" />
+<text x="561" y="57" font-family="Arial" font-size="24.65753425" fill="#1576b8" font-weight="bold" text-anchor="start">3 · Split</text>
+<text x="561" y="91" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Train / validation / test</text>
+<path d="M217,68 L243,68" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M506,68 L535,68" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)" />
+<text x="1180" y="47" font-family="Arial" font-size="24.65753425" fill="#008779" font-weight="bold" text-anchor="end">DATA</text>
+<path d="M696,124 L696,153" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="15" y="170" width="380" height="119" rx="14" fill="#1576b8" fill-opacity=".055" stroke="#1576b8" stroke-width="2" />
+<text x="32" y="205" font-family="Arial" font-size="24.65753425" fill="#1576b8" font-weight="bold" text-anchor="start">Baseline: fixed HSV + HOG</text>
+<text x="32" y="240" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Fit scaler + SVM classifier</text>
+<text x="32" y="272" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">4,506 training images</text>
+<rect x="435" y="170" width="380" height="119" rx="14" fill="#d57a18" fill-opacity=".055" stroke="#d57a18" stroke-width="2" stroke-dasharray="8 6" />
+<text x="452" y="205" font-family="Arial" font-size="24.65753425" fill="#d57a18" font-weight="bold" text-anchor="start">CNN: MobileNetV3-Small</text>
+<text x="452" y="240" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">ImageNet start → AIDER fine-tuning</text>
+<text x="452" y="272" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Local training reproduction planned</text>
+<path d="M696,148 L205,148 L205,164" stroke="#53677a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M696,148 L624,148 L624,164" stroke="#53677a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="875" y="170" width="310" height="119" rx="14" fill="#008779" fill-opacity=".055" stroke="#008779" stroke-width="2" />
+<text x="892" y="205" font-family="Arial" font-size="24.65753425" fill="#008779" font-weight="bold" text-anchor="start">Choose on validation</text>
+<text x="892" y="240" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">965 images · macro-F1</text>
+<text x="892" y="272" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">Same split for both models</text>
+<path d="M824,230 L863,230" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M205,291 L205,330 L850,330 L850,263" stroke="#53677a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M850,263 L864,263" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="15" y="354" width="800" height="94" rx="14" fill="#008779" fill-opacity=".055" stroke="#008779" stroke-width="2" />
+<text x="33" y="390" font-family="Arial" font-size="24.65753425" fill="#008779" font-weight="bold" text-anchor="start">Use a saved model</text>
+<text x="33" y="426" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">RGB → preprocessing → model scores → Gradio → human review</text>
+<rect x="875" y="354" width="310" height="94" rx="14" fill="#d57a18" fill-opacity=".055" stroke="#d57a18" stroke-width="2" stroke-dasharray="8 6" />
+<text x="892" y="389" font-family="Arial" font-size="24.65753425" fill="#d57a18" font-weight="bold" text-anchor="start">Final test: 962 images</text>
+<text x="892" y="425" font-family="Arial" font-size="21.91780822" fill="#102c46" font-weight="normal" text-anchor="start">After choosing the models</text>
+<path d="M1030,299 L1030,343" fill="none" stroke="#53677a" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="8 6" />
+</svg>

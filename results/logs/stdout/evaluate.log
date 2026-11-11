@@ -1,0 +1,12 @@
+
+===== STEP: evaluate =====
+2026-11-04 16:06:17,603 [INFO] evaluate: baseline TEST: acc=0.7370 macroF1=0.5809
+2026-11-04 16:06:21,216 [INFO] evaluate: improved TEST: acc=0.9647 macroF1=0.9451
+2026-11-04 16:06:26,320 [INFO] evaluate: comparison:
+      model  accuracy  macro_f1  n_test  ms_per_image
+0  baseline  0.737006  0.580886     962     10.420039
+1  improved  0.964657  0.945096     962     11.009272
+
+real	0m20.962s
+user	1m17.115s
+sys	0m11.256s

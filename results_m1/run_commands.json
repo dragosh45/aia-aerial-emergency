@@ -1,0 +1,123 @@
+[
+  {
+    "stage": "download",
+    "command": [
+      "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/.venv/bin/python",
+      "main.py",
+      "download",
+      "--config",
+      "configs/config_m1.yaml"
+    ],
+    "cwd": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency",
+    "started_utc": "2026-11-08T10:59:13.279881+00:00",
+    "finished_utc": "2026-11-08T11:00:03.073303+00:00",
+    "wall_seconds": 49.793,
+    "exit_code": 0,
+    "stdout_log": "results_m1/logs/stdout/download_local.log",
+    "thread_env": {
+      "OMP_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "VECLIB_MAXIMUM_THREADS": "4",
+      "PYTHONHASHSEED": "42"
+    }
+  },
+  {
+    "stage": "tests",
+    "command": [
+      "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/.venv/bin/python",
+      "-m",
+      "pytest",
+      "-v"
+    ],
+    "cwd": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency",
+    "started_utc": "2026-11-08T10:59:12.204092+00:00",
+    "finished_utc": "2026-11-08T11:00:09.946580+00:00",
+    "wall_seconds": 57.742,
+    "exit_code": 0,
+    "stdout_log": "results_m1/logs/stdout/tests_local.log",
+    "thread_env": {
+      "OMP_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "VECLIB_MAXIMUM_THREADS": "4",
+      "PYTHONHASHSEED": "42"
+    }
+  },
+  {
+    "stage": "check",
+    "command": [
+      "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/.venv/bin/python",
+      "-m",
+      "cProfile",
+      "-o",
+      "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/results_m1/check_calls.prof",
+      "main.py",
+      "check",
+      "--config",
+      "configs/config_m1.yaml"
+    ],
+    "cwd": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency",
+    "started_utc": "2026-11-08T11:00:50.628151+00:00",
+    "finished_utc": "2026-11-08T11:01:06.386895+00:00",
+    "wall_seconds": 15.758,
+    "exit_code": 0,
+    "stdout_log": "results_m1/logs/stdout/check_local.log",
+    "thread_env": {
+      "OMP_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "VECLIB_MAXIMUM_THREADS": "4",
+      "PYTHONHASHSEED": "42"
+    }
+  },
+  {
+    "stage": "split",
+    "command": [
+      "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/.venv/bin/python",
+      "-m",
+      "cProfile",
+      "-o",
+      "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/results_m1/split_calls.prof",
+      "main.py",
+      "split",
+      "--config",
+      "configs/config_m1.yaml"
+    ],
+    "cwd": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency",
+    "started_utc": "2026-11-08T11:01:42.191250+00:00",
+    "finished_utc": "2026-11-08T11:01:48.730116+00:00",
+    "wall_seconds": 6.538,
+    "exit_code": 0,
+    "stdout_log": "results_m1/logs/stdout/split_local.log",
+    "thread_env": {
+      "OMP_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "VECLIB_MAXIMUM_THREADS": "4",
+      "PYTHONHASHSEED": "42"
+    }
+  },
+  {
+    "stage": "baseline",
+    "command": [
+      "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/.venv/bin/python",
+      "-m",
+      "cProfile",
+      "-o",
+      "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency/results_m1/baseline_calls.prof",
+      "main.py",
+      "baseline",
+      "--config",
+      "configs/config_m1.yaml"
+    ],
+    "cwd": "/Users/h1dr0g3n/Downloads/Aerial emergency classifications/aia_aerial_emergency",
+    "started_utc": "2026-11-08T11:02:32.500987+00:00",
+    "finished_utc": "2026-11-08T11:03:12.104792+00:00",
+    "wall_seconds": 39.603,
+    "exit_code": 0,
+    "stdout_log": "results_m1/logs/stdout/baseline_local.log",
+    "thread_env": {
+      "OMP_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "VECLIB_MAXIMUM_THREADS": "4",
+      "PYTHONHASHSEED": "42"
+    }
+  }
+]

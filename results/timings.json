@@ -1,0 +1,7 @@
+{
+  "check": 23.56,
+  "baseline_train": 246.8,
+  "improved_train": 1015.93,
+  "evaluate_test": 15.35,
+  "robustness": 83.73
+}

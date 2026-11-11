@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#53677a" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="860" fill="white"/>
+<text x="30" y="38" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#102c46" text-anchor="start">M1 / Actual worked validation image -&gt; class prediction</text>
+<text x="30" y="67" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#53677a" text-anchor="start">fire/fire_image0009.jpg | reference label: fire | image selected by saved row order.</text>
+<rect x="25" y="110" width="350" height="160" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="140" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">1. Load original pixels</text>
+<text x="40" y="169" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">PIL RGB: 360 x 360</text>
+<text x="40" y="193" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Path = data_root / rel_path</text>
+<text x="40" y="217" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Label fire -&gt; integer ID 1</text>
+<text x="40" y="241" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">This is a validation image.</text>
+<rect x="425" y="110" width="350" height="160" rx="12" fill="#d57a18" fill-opacity="0.07" stroke="#d57a18" stroke-width="1.6"/>
+<text x="440" y="140" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#d57a18" text-anchor="start">2. extract_features()</text>
+<text x="440" y="169" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Resize to 128 x 128</text>
+<text x="440" y="193" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">HSV 32 + HOG 1764</text>
+<text x="440" y="217" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">NumPy shape (1796,)</text>
+<text x="440" y="241" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">dtype float32; first value 0.35809</text>
+<rect x="825" y="110" width="350" height="160" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="840" y="140" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">3. Stored scaler</text>
+<text x="840" y="169" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">transform(x[None])</text>
+<text x="840" y="193" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Shape (1, 1796)</text>
+<text x="840" y="217" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">First mean: 0.11430</text>
+<text x="840" y="241" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">First scaled value: 1.59902</text>
+<path d="M375,190 L425,190" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M775,190 L825,190" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="420" width="550" height="160" rx="12" fill="#1576b8" fill-opacity="0.07" stroke="#1576b8" stroke-width="1.6"/>
+<text x="40" y="450" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#1576b8" text-anchor="start">4. Fitted RBF-SVM -&gt; five decision scores</text>
+<text x="40" y="479" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">collapsed_building: 3.21247</text>
+<text x="40" y="502" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">fire: 4.26251</text>
+<text x="40" y="525" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">flooded_areas: -0.26938</text>
+<text x="40" y="548" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">normal: 1.93235</text>
+<text x="40" y="571" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#102c46" text-anchor="start">traffic_incident: 0.83356</text>
+<rect x="625" y="420" width="550" height="160" rx="12" fill="#008779" fill-opacity="0.07" stroke="#008779" stroke-width="1.6"/>
+<text x="640" y="450" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#008779" text-anchor="start">5. argmax -&gt; predicted label</text>
+<text x="640" y="479" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Chosen class: fire</text>
+<text x="640" y="503" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">True class: fire; correct: True</text>
+<text x="640" y="527" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Softmax display score: 0.67097</text>
+<text x="640" y="551" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">No refitting or weight updates happened here.</text>
+<path d="M1000,270 L1000,340" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M1000,340 L300,340" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M300,340 L300,420" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M575,500 L625,500" stroke="#53677a" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="25" y="690" width="1150" height="100" rx="12" fill="#53677a" fill-opacity="0.07" stroke="#53677a" stroke-width="1.6"/>
+<text x="40" y="720" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#53677a" text-anchor="start">From one example to validation metrics</text>
+<text x="40" y="749" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">This worked example explains one prediction. Candidate ranking uses all 965 validation images.</text>
+<text x="40" y="773" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#102c46" text-anchor="start">Test images and the saved original CNN are not used by this diagnostic.</text>
+</svg>

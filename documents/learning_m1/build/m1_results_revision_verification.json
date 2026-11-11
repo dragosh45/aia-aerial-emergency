@@ -1,0 +1,37 @@
+{
+  "slides_and_notes_titles_match": true,
+  "slide_count": 20,
+  "quoted_script_words": 915,
+  "timing_seconds": 600,
+  "all_candidate_values_verified": true,
+  "provenance_paragraph_removed": true,
+  "pdfs": {
+    "M1_PRESENTATION_EN": {
+      "pages": 20,
+      "fonts": [
+        "KEIQVU+ArialMT",
+        "QVFYVD+Arial-BoldMT"
+      ],
+      "outside_words": 0
+    },
+    "M1_SPEAKER_NOTES_EN": {
+      "pages": 10,
+      "fonts": [
+        "FVFAKO+Arial-ItalicMT",
+        "VVEIJZ+ArialMT",
+        "ZUKELZ+Arial-BoldMT"
+      ],
+      "outside_words": 0
+    },
+    "M1_PRESENTATION_REVIEW_EN": {
+      "pages": 3,
+      "fonts": [
+        "AKAJNC+Arial-ItalicMT",
+        "DJMGJE+ArialMT",
+        "OSGILH+Arial-BoldMT"
+      ],
+      "outside_words": 0
+    }
+  },
+  "scope": "Document revision using saved run evidence; no new training or inference."
+}
