@@ -1,0 +1,6 @@
+2026-12-04 10:16:17,248 [INFO] evaluate: baseline TEST: acc=0.7370 macroF1=0.5809
+2026-12-04 10:16:19,329 [INFO] evaluate: improved TEST: acc=0.9719 macroF1=0.9548
+2026-12-04 10:16:35,545 [INFO] evaluate: comparison:
+      model  accuracy  macro_f1  n_test  ms_per_image
+0  baseline  0.737006  0.580886     962      6.517671
+1  improved  0.971933  0.954763     962     71.086046

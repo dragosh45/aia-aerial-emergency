@@ -1,0 +1,26 @@
+filename,true_label,pred_label,correct,score,min_phash_dist_to_aider,aider_overlap_flag,source_url,license
+ext_collapsed_01.jpg,collapsed_building,collapsed_building,True,0.7178,18,False,"https://commons.wikimedia.org/wiki/File:US_Navy_110322-N-SB672-673_An_aerial_view_of_Baba_Utatsu_Minamisanriku,_Motoyoshi,_Japan,_11_days_after_a_9.0_magnitude_earthquake_and_subsequent_tsunami.jpg",Public domain
+ext_collapsed_02.jpg,collapsed_building,normal,False,0.7427,16,False,https://commons.wikimedia.org/wiki/File:FEMA_-_19034_-_Photograph_by_Leif_Skoogfors_taken_on_11-10-2005_in_Indiana.jpg,Public domain
+ext_collapsed_03.jpg,collapsed_building,collapsed_building,True,0.7157,16,False,https://commons.wikimedia.org/wiki/File:FEMA_-_19035_-_Photograph_by_Leif_Skoogfors_taken_on_11-10-2005_in_Indiana.jpg,Public domain
+ext_collapsed_04.jpg,collapsed_building,flooded_areas,False,0.6594,18,False,https://commons.wikimedia.org/wiki/File:Haitian_national_palace_earthquake.jpg,CC BY 2.0
+ext_collapsed_05.jpg,collapsed_building,collapsed_building,True,0.6787,14,False,https://commons.wikimedia.org/wiki/File:UN_Haiti_-_MINUSTAH_HQ_after_2010_earthquake.jpg,CC BY 2.0
+ext_fire_01.jpg,fire,normal,False,0.7642,14,False,https://commons.wikimedia.org/wiki/File:Aerial_reconnaissance_flight_over_Whitney_Fire_on_Cumberland_Island_2_(b0547c06-9e5b-40a0-9403-2a79eb7c8230).JPG,Public domain
+ext_fire_02.jpg,fire,normal,False,0.6703,16,False,"https://commons.wikimedia.org/wiki/File:Views_of_Trapper_Fire,_Glacier_National_Park_(56e98f5a-227f-4bd8-a8c7-cd62f382a83b).jpg",Public domain
+ext_fire_03.jpg,fire,fire,True,0.6689,18,False,https://commons.wikimedia.org/wiki/File:Aerial_photography_of_big_white_fire_smoke_from_forest_fire.jpg,Public domain
+ext_fire_04.jpg,fire,normal,False,0.6561,18,False,https://commons.wikimedia.org/wiki/File:Huge_smoke_rising_from_forest_fire.jpg,Public domain
+ext_fire_05.jpg,fire,normal,False,0.7121,12,False,https://commons.wikimedia.org/wiki/File:Aerial_photography_of_forest_fire_and_smoke.jpg,Public domain
+ext_flood_01.jpg,flooded_areas,traffic_incident,False,0.6529,16,False,https://commons.wikimedia.org/wiki/File:North_Dakota_flood_relief_(Image_4_of_8).jpg,CC BY 2.0
+ext_flood_02.jpg,flooded_areas,normal,False,0.6614,18,False,https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_1930_Kibutz_Gan-Shmuel_zg2-_4_%D7%92%D7%9F-%D7%A9%D7%9E%D7%95%D7%90%D7%9C-%D7%A9%D7%98%D7%A4%D7%95%D7%9F_%D7%91%D7%A0%D7%97%D7%9C_%D7%97%D7%93%D7%A8%D7%94_1992.jpg,CC BY 2.5
+ext_flood_03.jpg,flooded_areas,flooded_areas,True,0.671,14,False,https://commons.wikimedia.org/wiki/File:River_Severn_in_flood_in_Shrewsbury_(geograph_7682355).jpg,CC BY-SA 2.0
+ext_flood_04.jpg,flooded_areas,normal,False,0.6677,16,False,https://commons.wikimedia.org/wiki/File:River_Severn_in_flood_in_Shrewsbury_(geograph_7682662).jpg,CC BY-SA 2.0
+ext_flood_05.jpg,flooded_areas,normal,False,0.6642,14,False,https://commons.wikimedia.org/wiki/File:Sunrise_over_the_River_Severn_in_flood_at_Atcham_(geograph_7682876).jpg,CC BY-SA 2.0
+ext_traffic_01.jpg,traffic_incident,normal,False,0.6531,18,False,"https://commons.wikimedia.org/wiki/File:Multi_vehicle_accident_-_M4_Motorway,_Sydney,_NSW_(8076218867).jpg",CC BY 2.0
+ext_traffic_02.jpg,traffic_incident,traffic_incident,True,0.6476,18,False,"https://commons.wikimedia.org/wiki/File:Multi_vehicle_accident_-_M4_Motorway,_Sydney,_NSW_(8076182859).jpg",CC BY 2.0
+ext_traffic_03.jpg,traffic_incident,normal,False,0.6473,18,False,"https://commons.wikimedia.org/wiki/File:Multi_vehicle_accident_-_M4_Motorway,_Sydney,_NSW_(8076135366).jpg",CC BY 2.0
+ext_traffic_04.jpg,traffic_incident,flooded_areas,False,0.6503,18,False,"https://commons.wikimedia.org/wiki/File:Multi_vehicle_accident_-_M4_Motorway,_Sydney,_NSW_(8076212343).jpg",CC BY 2.0
+ext_traffic_05.jpg,traffic_incident,flooded_areas,False,0.639,14,False,https://commons.wikimedia.org/wiki/File:2021_Fort_Worth_car_crash_CCTV.png,Public domain
+ext_normal_01.jpg,normal,flooded_areas,False,0.6474,16,False,https://commons.wikimedia.org/wiki/File:Aerial_view_of_Chatham_Town_Centre_(High_Street).jpg,CC0
+ext_normal_02.jpg,normal,flooded_areas,False,0.6687,16,False,"https://commons.wikimedia.org/wiki/File:Aerial_view_of_Chatham_Town_Centre_(High_Street)_and_its_surrounding_areas,_Kent.jpg",CC0
+ext_normal_03.jpg,normal,normal,True,0.6667,16,False,"https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Chatham_street_scene,_Kent.png",CC0
+ext_normal_04.jpg,normal,collapsed_building,False,0.6848,18,False,"https://commons.wikimedia.org/wiki/File:Aerial_view_of_Chatham_Waterfront,_Kent.jpg",CC0
+ext_normal_05.jpg,normal,normal,True,0.6969,18,False,"https://commons.wikimedia.org/wiki/File:Aerial_view_of_Chatham_Waterfront_bus_station,_Chatham_Town_Hall_and_Mountbatten_House,_17_May_2014.jpg",CC BY-SA 4.0

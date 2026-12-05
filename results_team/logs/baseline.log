@@ -1,0 +1,7 @@
+2026-12-04 09:34:50,379 [INFO] baseline: features: train (4506, 1796), val (965, 1796) (4.7 s)
+2026-12-04 09:34:50,743 [INFO] baseline: baseline candidate {'model': 'logreg', 'C': 0.01}: val macro-F1=0.5274 (0.36 s)
+2026-12-04 09:34:51,208 [INFO] baseline: baseline candidate {'model': 'logreg', 'C': 0.1}: val macro-F1=0.5146 (0.46 s)
+2026-12-04 09:34:51,640 [INFO] baseline: baseline candidate {'model': 'logreg', 'C': 1.0}: val macro-F1=0.4950 (0.43 s)
+2026-12-04 09:35:03,857 [INFO] baseline: baseline candidate {'model': 'svm_rbf', 'C': 1.0}: val macro-F1=0.6175 (12.22 s)
+2026-12-04 09:35:13,894 [INFO] baseline: baseline candidate {'model': 'svm_rbf', 'C': 10.0}: val macro-F1=0.5777 (10.05 s)
+2026-12-04 09:35:18,209 [INFO] baseline: selected {'model': 'svm_rbf', 'C': 1.0, 'val_macro_f1': 0.6175432075881438, 'fit_seconds': 12.22}; val acc=0.7668 macroF1=0.6175

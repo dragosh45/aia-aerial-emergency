@@ -1,0 +1,3 @@
+2026-12-04 09:34:34,958 [INFO] check: manifest: 6433 files in 5 class folders
+2026-12-04 09:34:34,964 [INFO] check: corrupted/unreadable: 0
+2026-12-04 09:34:39,043 [INFO] check: duplicates: {'n_images': 6433, 'n_exact_duplicate_pairs': 2, 'n_images_in_exact_groups': 4, 'n_redundant_exact_copies': 2, 'n_near_duplicate_pairs': 567, 'n_clusters_total': 6023, 'n_clusters_size_gt1': 217, 'n_images_in_clusters_size_gt1': 627, 'max_cluster_size': 16, 'n_cross_class_pairs': 2}

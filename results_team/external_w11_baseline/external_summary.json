@@ -1,0 +1,81 @@
+{
+  "n_total": 25,
+  "n_flagged_overlap_with_aider": 0,
+  "n_evaluated_clean": 25,
+  "model_path": "/Users/h1dr0g3n/pdqRepo/aia-aerial-emergency/models_team/model_baseline.joblib",
+  "kind": "baseline",
+  "metrics": {
+    "n": 25,
+    "accuracy": 0.32,
+    "macro_f1": 0.3405653170359053,
+    "per_class": {
+      "collapsed_building": {
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666666,
+        "support": 5
+      },
+      "fire": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333333333333333,
+        "support": 5
+      },
+      "flooded_areas": {
+        "precision": 0.16666666666666666,
+        "recall": 0.2,
+        "f1": 0.18181818181818182,
+        "support": 5
+      },
+      "normal": {
+        "precision": 0.16666666666666666,
+        "recall": 0.4,
+        "f1": 0.23529411764705882,
+        "support": 5
+      },
+      "traffic_incident": {
+        "precision": 0.5,
+        "recall": 0.2,
+        "f1": 0.2857142857142857,
+        "support": 5
+      }
+    },
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        3,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        1
+      ]
+    ]
+  }
+}

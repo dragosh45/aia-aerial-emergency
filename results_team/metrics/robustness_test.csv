@@ -1,0 +1,15 @@
+model,condition,param,accuracy,macro_f1,acc_drop,macro_f1_drop
+baseline,clean,,0.737,0.5809,0.0,0.0
+baseline,gaussian_blur,1.5,0.7495,0.5802,-0.0125,0.0007
+baseline,gaussian_blur,3.0,0.736,0.5169,0.001,0.064
+baseline,brightness,0.5,0.7453,0.5845,-0.0083,-0.0036
+baseline,brightness,1.5,0.738,0.5747,-0.001,0.0062
+baseline,jpeg,30.0,0.7277,0.5765,0.0094,0.0044
+baseline,jpeg,10.0,0.7069,0.5525,0.0301,0.0284
+improved,clean,,0.9719,0.9548,0.0,0.0
+improved,gaussian_blur,1.5,0.9605,0.9395,0.0114,0.0153
+improved,gaussian_blur,3.0,0.9241,0.8864,0.0478,0.0684
+improved,brightness,0.5,0.9636,0.9423,0.0083,0.0125
+improved,brightness,1.5,0.9584,0.9355,0.0135,0.0193
+improved,jpeg,30.0,0.9678,0.949,0.0042,0.0058
+improved,jpeg,10.0,0.9262,0.8891,0.0457,0.0657

@@ -1,0 +1,10 @@
+2026-12-04 10:03:30,482 [INFO] split: split table:
+split               train  val  test  total
+label                                      
+collapsed_building    358   77    76    511
+fire                  365   78    78    521
+flooded_areas         369   79    78    526
+normal               3075  658   657   4390
+traffic_incident      340   72    73    485
+total                4507  964   962   6433
+leakage check ok=True

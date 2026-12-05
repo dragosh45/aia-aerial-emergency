@@ -1,0 +1,3 @@
+filename,true_label,source_url,license,notes
+example_fire_01.jpg,fire,https://commons.wikimedia.org/wiki/File:REPLACE_ME,CC BY-SA 4.0,Replace with real legal non-AIDER image before running functions/eval_external.py
+example_flood_01.jpg,flooded_areas,https://commons.wikimedia.org/wiki/File:REPLACE_ME,Public Domain,No identifiable persons; aerial view only

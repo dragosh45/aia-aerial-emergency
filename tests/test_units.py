@@ -100,6 +100,19 @@ def test_model_forward_shape():
         assert m(torch.zeros(2, 3, 64, 64)).shape == (2, 5)
 
 
+def test_gradcam_overlay_shape(tmp_path):
+    from functions.cnn import save_cnn
+    from functions.predict import Predictor
+
+    ckpt = tmp_path / "m.pt"
+    m = build_model("mobilenet_v3_small", 5, pretrained=False).eval()
+    save_cnn(m, "mobilenet_v3_small", ["a", "b", "c", "d", "e"], 64, ckpt)
+    pred = Predictor(ckpt, "improved")
+    img = Image.new("RGB", (90, 70), (120, 40, 20))
+    cam = pred.explain_gradcam(img)
+    assert cam is not None and cam.size == img.size and cam.mode == "RGB"
+
+
 def test_class_weights_balanced():
     w = class_weights([0, 0, 0, 1], 2)
     assert torch.allclose(w, torch.tensor([4 / 6, 2.0]))
@@ -111,3 +124,23 @@ def test_metrics_values():
     assert m["confusion_matrix"] == [[1, 1], [0, 2]]
     assert abs(m["per_class"]["y"]["precision"] - 2 / 3) < 1e-9
     assert abs(m["macro_f1"] - np.mean([2 / 3, 0.8])) < 1e-9
+
+
+def test_calibration_ece():
+    from functions.calibration import compute_ece
+
+    probs = np.array([[0.95, 0.05], [0.95, 0.05], [0.10, 0.90], [0.05, 0.95]])
+    y = np.array([0, 1, 1, 1])  # 3/4 correct, 1 high-conf error (>=0.90)
+    res = compute_ece(probs, y, n_bins=10)
+    assert res["n"] == 4 and res["n_errors"] == 1 and res["n_errors_conf_ge_0_90"] == 1
+    assert 0.0 <= res["ece"] <= 1.0
+
+
+def test_external_overlap_phash():
+    import imagehash
+    from functions.eval_external import check_aider_overlap
+
+    im1 = Image.fromarray(np.random.default_rng(123).integers(0, 255, (64, 64, 3), dtype=np.uint8))
+    h1 = imagehash.phash(im1, hash_size=8)
+    overlap, dist = check_aider_overlap(im1, [h1], max_hamming=4)
+    assert overlap is True and dist == 0

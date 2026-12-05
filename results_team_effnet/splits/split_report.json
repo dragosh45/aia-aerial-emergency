@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "fractions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "leakage_check": {
+    "overlap_rel_path": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    },
+    "overlap_sha256": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    },
+    "overlap_cluster_id": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    },
+    "ok": true
+  },
+  "note": "No event/flight/location metadata available in AIDER: images of the same event may still fall in different splits. Only exact/near-duplicate clusters are kept together."
+}

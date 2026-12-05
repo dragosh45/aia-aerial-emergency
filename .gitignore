@@ -4,6 +4,9 @@ data/AIDER/
 *.zip
 # Galerie miniaturi AIDER (generata la cerere cu `python main.py gallery`)
 results/gallery/
+results_team*/gallery/
+documents/report/_typst_build/
+documents/_log_build/
 __pycache__/
 *.pyc
 .pytest_cache/

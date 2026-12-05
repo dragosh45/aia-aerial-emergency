@@ -82,5 +82,6 @@ def plot_history(history: list[dict], path) -> None:
     ax2.set_ylabel("val macro-F1")
     fig.legend(loc="lower center", ncol=2)
     fig.tight_layout()
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path, dpi=120)
     plt.close(fig)

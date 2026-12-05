@@ -1,0 +1,9 @@
+2026-12-04 10:06:34,064 [INFO] improved: efficientnet_b0 pretrained=True device=mps threads=8 params=4,013,953
+2026-12-04 10:07:20,864 [INFO] improved: epoch 1: loss=0.5082 val_acc=0.9078 val_macroF1=0.8734 (46.7 s)
+2026-12-04 10:08:16,515 [INFO] improved: epoch 2: loss=0.2124 val_acc=0.9420 val_macroF1=0.8969 (55.6 s)
+2026-12-04 10:09:01,508 [INFO] improved: epoch 3: loss=0.2079 val_acc=0.9617 val_macroF1=0.9408 (45.0 s)
+2026-12-04 10:09:49,617 [INFO] improved: epoch 4: loss=0.1180 val_acc=0.9544 val_macroF1=0.9268 (48.1 s)
+2026-12-04 10:10:28,981 [INFO] improved: epoch 5: loss=0.1023 val_acc=0.9534 val_macroF1=0.9190 (39.4 s)
+2026-12-04 10:11:16,150 [INFO] improved: epoch 6: loss=0.0828 val_acc=0.9554 val_macroF1=0.9317 (47.2 s)
+2026-12-04 10:11:57,926 [INFO] improved: epoch 7: loss=0.0813 val_acc=0.9523 val_macroF1=0.9282 (41.8 s)
+2026-12-04 10:11:57,926 [INFO] improved: early stopping at epoch 7 (best val macro-F1=0.9408)

@@ -1,0 +1,162 @@
+{
+  "val": {
+    "n": 965,
+    "accuracy": 0.9678756476683937,
+    "avg_confidence": 0.976917564868927,
+    "ece": 0.016857344869504916,
+    "n_errors": 31,
+    "n_errors_conf_ge_0_90": 12,
+    "bins": [
+      {
+        "bin_lo": 0.0,
+        "bin_hi": 0.1,
+        "count": 0,
+        "avg_acc": null,
+        "avg_conf": null
+      },
+      {
+        "bin_lo": 0.1,
+        "bin_hi": 0.2,
+        "count": 0,
+        "avg_acc": null,
+        "avg_conf": null
+      },
+      {
+        "bin_lo": 0.2,
+        "bin_hi": 0.3,
+        "count": 0,
+        "avg_acc": null,
+        "avg_conf": null
+      },
+      {
+        "bin_lo": 0.3,
+        "bin_hi": 0.4,
+        "count": 0,
+        "avg_acc": null,
+        "avg_conf": null
+      },
+      {
+        "bin_lo": 0.4,
+        "bin_hi": 0.5,
+        "count": 6,
+        "avg_acc": 0.6666666666666666,
+        "avg_conf": 0.45930907130241394
+      },
+      {
+        "bin_lo": 0.5,
+        "bin_hi": 0.6,
+        "count": 9,
+        "avg_acc": 0.5555555555555556,
+        "avg_conf": 0.5547954440116882
+      },
+      {
+        "bin_lo": 0.6,
+        "bin_hi": 0.7,
+        "count": 14,
+        "avg_acc": 0.5,
+        "avg_conf": 0.6515535116195679
+      },
+      {
+        "bin_lo": 0.7,
+        "bin_hi": 0.8,
+        "count": 13,
+        "avg_acc": 0.9230769230769231,
+        "avg_conf": 0.7292341589927673
+      },
+      {
+        "bin_lo": 0.8,
+        "bin_hi": 0.9,
+        "count": 23,
+        "avg_acc": 0.782608695652174,
+        "avg_conf": 0.8585110306739807
+      },
+      {
+        "bin_lo": 0.9,
+        "bin_hi": 1.0,
+        "count": 900,
+        "avg_acc": 0.9866666666666667,
+        "avg_conf": 0.9962543249130249
+      }
+    ]
+  },
+  "test": {
+    "n": 962,
+    "accuracy": 0.9719334719334719,
+    "avg_confidence": 0.9819390773773193,
+    "ece": 0.016164296072386924,
+    "n_errors": 27,
+    "n_errors_conf_ge_0_90": 13,
+    "bins": [
+      {
+        "bin_lo": 0.0,
+        "bin_hi": 0.1,
+        "count": 0,
+        "avg_acc": null,
+        "avg_conf": null
+      },
+      {
+        "bin_lo": 0.1,
+        "bin_hi": 0.2,
+        "count": 0,
+        "avg_acc": null,
+        "avg_conf": null
+      },
+      {
+        "bin_lo": 0.2,
+        "bin_hi": 0.3,
+        "count": 0,
+        "avg_acc": null,
+        "avg_conf": null
+      },
+      {
+        "bin_lo": 0.3,
+        "bin_hi": 0.4,
+        "count": 0,
+        "avg_acc": null,
+        "avg_conf": null
+      },
+      {
+        "bin_lo": 0.4,
+        "bin_hi": 0.5,
+        "count": 2,
+        "avg_acc": 1.0,
+        "avg_conf": 0.4287530779838562
+      },
+      {
+        "bin_lo": 0.5,
+        "bin_hi": 0.6,
+        "count": 9,
+        "avg_acc": 0.7777777777777778,
+        "avg_conf": 0.5755722522735596
+      },
+      {
+        "bin_lo": 0.6,
+        "bin_hi": 0.7,
+        "count": 7,
+        "avg_acc": 0.42857142857142855,
+        "avg_conf": 0.6682879328727722
+      },
+      {
+        "bin_lo": 0.7,
+        "bin_hi": 0.8,
+        "count": 14,
+        "avg_acc": 0.7142857142857143,
+        "avg_conf": 0.7622437477111816
+      },
+      {
+        "bin_lo": 0.8,
+        "bin_hi": 0.9,
+        "count": 21,
+        "avg_acc": 0.8095238095238095,
+        "avg_conf": 0.8558419346809387
+      },
+      {
+        "bin_lo": 0.9,
+        "bin_hi": 1.0,
+        "count": 909,
+        "avg_acc": 0.9856985698569857,
+        "avg_conf": 0.9958917498588562
+      }
+    ]
+  }
+}

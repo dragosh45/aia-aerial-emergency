@@ -1,0 +1,14 @@
+2026-12-04 10:16:45,132 [INFO] robustness: baseline clean(None): acc=0.7370 macroF1=0.5809
+2026-12-04 10:16:49,194 [INFO] robustness: baseline gaussian_blur(1.5): acc=0.7495 macroF1=0.5802
+2026-12-04 10:16:53,206 [INFO] robustness: baseline gaussian_blur(3.0): acc=0.7360 macroF1=0.5169
+2026-12-04 10:16:56,918 [INFO] robustness: baseline brightness(0.5): acc=0.7453 macroF1=0.5845
+2026-12-04 10:17:00,667 [INFO] robustness: baseline brightness(1.5): acc=0.7380 macroF1=0.5747
+2026-12-04 10:17:04,498 [INFO] robustness: baseline jpeg(30): acc=0.7277 macroF1=0.5765
+2026-12-04 10:17:08,277 [INFO] robustness: baseline jpeg(10): acc=0.7069 macroF1=0.5525
+2026-12-04 10:17:09,573 [INFO] robustness: improved clean(None): acc=0.9719 macroF1=0.9548
+2026-12-04 10:17:10,894 [INFO] robustness: improved gaussian_blur(1.5): acc=0.9605 macroF1=0.9395
+2026-12-04 10:17:12,096 [INFO] robustness: improved gaussian_blur(3.0): acc=0.9241 macroF1=0.8864
+2026-12-04 10:17:13,119 [INFO] robustness: improved brightness(0.5): acc=0.9636 macroF1=0.9423
+2026-12-04 10:17:14,273 [INFO] robustness: improved brightness(1.5): acc=0.9584 macroF1=0.9355
+2026-12-04 10:17:15,683 [INFO] robustness: improved jpeg(30): acc=0.9678 macroF1=0.9490
+2026-12-04 10:17:17,007 [INFO] robustness: improved jpeg(10): acc=0.9262 macroF1=0.8891
